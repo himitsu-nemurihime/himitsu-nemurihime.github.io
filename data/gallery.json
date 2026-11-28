@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-11-28",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,92 @@
   }
  },
  "counts": {
-  "sfw:lilia": 629,
-  "sfw:sefi": 474,
-  "sfw:tiru": 461,
+  "sfw:lilia": 632,
+  "sfw:tiru": 462,
+  "sfw:sefi": 476,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 708,
+ "held": 709,
  "items": [
+  {
+   "id": "fbc7e6da4d2a",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "雨上がりの昼のアパートのベランダ。黒い傘・透明のビニール傘・小さな折りたたみ傘……使った傘を全部広げて干したら、ベランダ",
+   "date": "2026-11-28",
+   "src": "img/g/sfw/lilia/fbc7e6da4d2a.webp",
+   "thumb": "img/g/sfw/lilia/fbc7e6da4d2a_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "afc13071ae09",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "古城の城門の前。赤い衛兵のジャケットに黒い毛皮の帽子の見習い衛兵のティルナが、長い槍をまっすぐ立てて敬礼し、ちょっと得意",
+   "date": "2026-11-28",
+   "src": "img/g/sfw/tiru/afc13071ae09.webp",
+   "thumb": "img/g/sfw/tiru/afc13071ae09_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "71b20e4387cc",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 冬の夜の河原で打ち上がる花火を見上げる（",
+   "date": "2026-11-28",
+   "src": "img/g/sfw/sefi/71b20e4387cc.webp",
+   "thumb": "img/g/sfw/sefi/71b20e4387cc_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "623f398a7672",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の古いお屋敷の庭の生け垣の迷路。ティルナが「こっちだよ！」と先に走っていって行き止まりにぶつかり、両手を上げて",
+   "date": "2026-11-28",
+   "src": "img/g/sfw/lilia/623f398a7672.webp",
+   "thumb": "img/g/sfw/lilia/623f398a7672_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "1435690bb6a2",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子が店主のレトロな喫茶店のマッチ箱",
+   "date": "2026-11-28",
+   "src": "img/g/sfw/lilia/1435690bb6a2.webp",
+   "thumb": "img/g/sfw/lilia/1435690bb6a2_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "0c021dd63f0e",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "猫と人の日にちなんで、猫と毛糸玉、暖かい",
+   "date": "2026-11-28",
+   "src": "img/g/sfw/sefi/0c021dd63f0e.webp",
+   "thumb": "img/g/sfw/sefi/0c021dd63f0e_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "e696b49450cd",
    "char": "lilia",
