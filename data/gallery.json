@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "sfw:lilia": 636,
+  "sfw:lilia": 637,
   "sfw:tiru": 466,
   "sfw:sefi": 480,
   "sfw:three": 12
@@ -41,6 +41,19 @@
    "date": "2026-11-28",
    "src": "img/g/sfw/lilia/fbc7e6da4d2a.webp",
    "thumb": "img/g/sfw/lilia/fbc7e6da4d2a_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "c1cc01909394",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼のボルダリングジムのカラフルな壁。ティルナがいちばん上のホールドに片手でぶら下がって、もう片方の手をぶんぶん振って",
+   "date": "2026-11-28",
+   "src": "img/g/sfw/lilia/c1cc01909394.webp",
+   "thumb": "img/g/sfw/lilia/c1cc01909394_t.webp",
    "w": 720,
    "h": 1280
   },
