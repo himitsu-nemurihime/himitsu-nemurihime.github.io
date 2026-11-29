@@ -23,13 +23,13 @@
   }
  },
  "counts": {
-  "sfw:lilia": 632,
-  "sfw:tiru": 462,
-  "sfw:sefi": 476,
+  "sfw:lilia": 636,
+  "sfw:tiru": 466,
+  "sfw:sefi": 480,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 709,
+ "held": 728,
  "items": [
   {
    "id": "fbc7e6da4d2a",
@@ -110,6 +110,19 @@
    "h": 1280
   },
   {
+   "id": "f6f1fe042a24",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ネオンサイン 3",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/tiru/f6f1fe042a24.webp",
+   "thumb": "img/g/sfw/tiru/f6f1fe042a24_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "e696b49450cd",
    "char": "lilia",
    "nsfw": false,
@@ -119,6 +132,19 @@
    "date": "2026-11-27",
    "src": "img/g/sfw/lilia/e696b49450cd.webp",
    "thumb": "img/g/sfw/lilia/e696b49450cd_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "e577fe31b201",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#隔離エリア",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/lilia/e577fe31b201.webp",
+   "thumb": "img/g/sfw/lilia/e577fe31b201_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -145,6 +171,19 @@
    "date": "2026-11-27",
    "src": "img/g/sfw/sefi/d5d8fd3c91f9.webp",
    "thumb": "img/g/sfw/sefi/d5d8fd3c91f9_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "d21c895bf1a1",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#隔離エリア 3",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/tiru/d21c895bf1a1.webp",
+   "thumb": "img/g/sfw/tiru/d21c895bf1a1_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -214,6 +253,32 @@
    "h": 1280
   },
   {
+   "id": "71fa08635ac7",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ハプニング 2",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/sefi/71fa08635ac7.webp",
+   "thumb": "img/g/sfw/sefi/71fa08635ac7_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "652c4488d483",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ハプニング",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/lilia/652c4488d483.webp",
+   "thumb": "img/g/sfw/lilia/652c4488d483_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "5d03ca6d8a2b",
    "char": "lilia",
    "nsfw": false,
@@ -236,6 +301,19 @@
    "date": "2026-11-27",
    "src": "img/g/sfw/lilia/5140730232c1.webp",
    "thumb": "img/g/sfw/lilia/5140730232c1_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "45dadf7f896e",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#隔離エリア 2",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/sefi/45dadf7f896e.webp",
+   "thumb": "img/g/sfw/sefi/45dadf7f896e_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -305,6 +383,32 @@
    "h": 1280
   },
   {
+   "id": "216282654338",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ハプニング 3",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/tiru/216282654338.webp",
+   "thumb": "img/g/sfw/tiru/216282654338_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "1f1c9c58a2d6",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ハンドメイド 2",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/sefi/1f1c9c58a2d6.webp",
+   "thumb": "img/g/sfw/sefi/1f1c9c58a2d6_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
    "id": "1aa51bac0480",
    "char": "sefi",
    "nsfw": false,
@@ -315,6 +419,58 @@
    "src": "img/g/sfw/sefi/1aa51bac0480.webp",
    "thumb": "img/g/sfw/sefi/1aa51bac0480_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0e449398982d",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ネオンサイン 2",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/sefi/0e449398982d.webp",
+   "thumb": "img/g/sfw/sefi/0e449398982d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0c206d78a273",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ネオンサイン",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/lilia/0c206d78a273.webp",
+   "thumb": "img/g/sfw/lilia/0c206d78a273_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "04860dba5e65",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ハンドメイド",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/lilia/04860dba5e65.webp",
+   "thumb": "img/g/sfw/lilia/04860dba5e65_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "01089c7745e6",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ハンドメイド 3",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/tiru/01089c7745e6.webp",
+   "thumb": "img/g/sfw/tiru/01089c7745e6_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
