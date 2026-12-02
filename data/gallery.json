@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "sfw:lilia": 664,
+  "sfw:lilia": 665,
   "sfw:tiru": 488,
   "sfw:sefi": 502,
   "sfw:three": 12
@@ -80,6 +80,19 @@
    "date": "2026-12-01",
    "src": "img/g/sfw/lilia/b3922c592c21.webp",
    "thumb": "img/g/sfw/lilia/b3922c592c21_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8fcaba7133a1",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#音楽",
+   "date": "2026-12-01",
+   "src": "img/g/sfw/lilia/8fcaba7133a1.webp",
+   "thumb": "img/g/sfw/lilia/8fcaba7133a1_t.webp",
    "w": 720,
    "h": 1280
   },
