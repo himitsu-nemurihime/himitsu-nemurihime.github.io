@@ -23,14 +23,27 @@
   }
  },
  "counts": {
-  "sfw:tiru": 500,
-  "sfw:lilia": 675,
-  "sfw:sefi": 510,
+  "sfw:sefi": 512,
+  "sfw:tiru": 503,
+  "sfw:lilia": 680,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 791,
+ "held": 795,
  "items": [
+  {
+   "id": "f75d5a8c8364",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝のしんとした屋内のアーチェリー場。セフィリアが背すじをまっすぐ伸ばして洋弓を前へ構えたまま、矢を放ったあとの遠くの",
+   "date": "2026-12-03",
+   "src": "img/g/sfw/sefi/f75d5a8c8364.webp",
+   "thumb": "img/g/sfw/sefi/f75d5a8c8364_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "f6c6165ab080",
    "char": "tiru",
@@ -71,6 +84,32 @@
    "h": 1280
   },
   {
+   "id": "d600c466e574",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの午後の長い坂道のサイクリング。黒いサイクルウェアのリリアが立ちこぎで坂を上りきり、てっぺんで片足をついて、白い息",
+   "date": "2026-12-03",
+   "src": "img/g/sfw/lilia/d600c466e574.webp",
+   "thumb": "img/g/sfw/lilia/d600c466e574_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "c3a4046431a1",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子が主役の冬のショーウィンドウを作",
+   "date": "2026-12-03",
+   "src": "img/g/sfw/tiru/c3a4046431a1.webp",
+   "thumb": "img/g/sfw/tiru/c3a4046431a1_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
    "id": "ba699ee2fdfc",
    "char": "lilia",
    "nsfw": false,
@@ -97,6 +136,58 @@
    "h": 1280
   },
   {
+   "id": "ab32ab8f9b99",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 冬の夜のお屋敷の廊下で燭台を手に肩ごしに",
+   "date": "2026-12-03",
+   "src": "img/g/sfw/lilia/ab32ab8f9b99.webp",
+   "thumb": "img/g/sfw/lilia/ab32ab8f9b99_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a647a6f2da4b",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "みかんの日のお昼。冬晴れの縁側で、ティルナがかごいっぱいのみかんの中からいちばん大きいのを両手でかかげ、皮をひと続きのお",
+   "date": "2026-12-03",
+   "src": "img/g/sfw/tiru/a647a6f2da4b.webp",
+   "thumb": "img/g/sfw/tiru/a647a6f2da4b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8a81ff50c441",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "雪の夜の大きなかまくらの中。まん中の七輪でおもちが3つぷくっとふくらみ、ティルナが箸で持ち上げたら思ったよりびよーんとの",
+   "date": "2026-12-03",
+   "src": "img/g/sfw/lilia/8a81ff50c441.webp",
+   "thumb": "img/g/sfw/lilia/8a81ff50c441_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8786a0c83eef",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の朝の城の図書塔の螺旋階段で、両腕いっぱいの本を抱えたリリアが踊り場でくるりと向きを変えた拍子に、一番上の一冊だけが宙",
+   "date": "2026-12-03",
+   "src": "img/g/sfw/lilia/8786a0c83eef.webp",
+   "thumb": "img/g/sfw/lilia/8786a0c83eef_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "7ff62a7f6a59",
    "char": "tiru",
    "nsfw": false,
@@ -110,6 +201,19 @@
    "h": 720
   },
   {
+   "id": "7dd0729b3f1c",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼のゴルフの打ちっぱなし。ティルナが思いきりクラブを振って空振りし、勢いでくるっと一回転して目をまるくし、セフィリア",
+   "date": "2026-12-03",
+   "src": "img/g/sfw/tiru/7dd0729b3f1c.webp",
+   "thumb": "img/g/sfw/tiru/7dd0729b3f1c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "7ae686969116",
    "char": "tiru",
    "nsfw": false,
@@ -119,6 +223,19 @@
    "date": "2026-12-03",
    "src": "img/g/sfw/tiru/7ae686969116.webp",
    "thumb": "img/g/sfw/tiru/7ae686969116_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "7a774d8eb516",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の午後のおやつどきの屋敷の台所。セフィリアが鍋つかみをはめた両手で、焼きたてのホットケーキを高く積んだお皿を持ち上げる",
+   "date": "2026-12-03",
+   "src": "img/g/sfw/sefi/7a774d8eb516.webp",
+   "thumb": "img/g/sfw/sefi/7a774d8eb516_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -146,6 +263,19 @@
    "src": "img/g/sfw/lilia/6aa7ddefa52a.webp",
    "thumb": "img/g/sfw/lilia/6aa7ddefa52a_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "674c0c95f013",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夕方の舞踏会の控えの間で、深紅の夜会ドレスのリリアが、背中のコルセットの紐を自分で締め直し、肩ごしにふり返って表情を",
+   "date": "2026-12-03",
+   "src": "img/g/sfw/lilia/674c0c95f013.webp",
+   "thumb": "img/g/sfw/lilia/674c0c95f013_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
