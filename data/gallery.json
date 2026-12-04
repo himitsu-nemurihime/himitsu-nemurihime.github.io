@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,105 @@
   }
  },
  "counts": {
-  "sfw:sefi": 512,
-  "sfw:tiru": 503,
-  "sfw:lilia": 680,
+  "sfw:tiru": 505,
+  "sfw:sefi": 513,
+  "sfw:lilia": 684,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 795,
+ "held": 811,
  "items": [
+  {
+   "id": "c2f097854c2a",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#愛知県 3",
+   "date": "2026-12-04",
+   "src": "img/g/sfw/tiru/c2f097854c2a.webp",
+   "thumb": "img/g/sfw/tiru/c2f097854c2a_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "b203283e4b8d",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#必きゅん技 3",
+   "date": "2026-12-04",
+   "src": "img/g/sfw/tiru/b203283e4b8d.webp",
+   "thumb": "img/g/sfw/tiru/b203283e4b8d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a78163bf34b3",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#愛知県 2",
+   "date": "2026-12-04",
+   "src": "img/g/sfw/sefi/a78163bf34b3.webp",
+   "thumb": "img/g/sfw/sefi/a78163bf34b3_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8e7513fb3a65",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#愛知県",
+   "date": "2026-12-04",
+   "src": "img/g/sfw/lilia/8e7513fb3a65.webp",
+   "thumb": "img/g/sfw/lilia/8e7513fb3a65_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "39e91dacdcee",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ポスター",
+   "date": "2026-12-04",
+   "src": "img/g/sfw/lilia/39e91dacdcee.webp",
+   "thumb": "img/g/sfw/lilia/39e91dacdcee_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "33f79a3a4555",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#必きゅん技",
+   "date": "2026-12-04",
+   "src": "img/g/sfw/lilia/33f79a3a4555.webp",
+   "thumb": "img/g/sfw/lilia/33f79a3a4555_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0cb5c0ad5145",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ポスター",
+   "date": "2026-12-04",
+   "src": "img/g/sfw/lilia/0cb5c0ad5145.webp",
+   "thumb": "img/g/sfw/lilia/0cb5c0ad5145_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "f75d5a8c8364",
    "char": "sefi",
