@@ -24,7 +24,7 @@
  },
  "counts": {
   "sfw:tiru": 505,
-  "sfw:sefi": 513,
+  "sfw:sefi": 514,
   "sfw:lilia": 684,
   "sfw:three": 12
  },
@@ -41,6 +41,19 @@
    "date": "2026-12-04",
    "src": "img/g/sfw/tiru/c2f097854c2a.webp",
    "thumb": "img/g/sfw/tiru/c2f097854c2a_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "b4b523e8b19c",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#必きゅん技 2",
+   "date": "2026-12-04",
+   "src": "img/g/sfw/sefi/b4b523e8b19c.webp",
+   "thumb": "img/g/sfw/sefi/b4b523e8b19c_t.webp",
    "w": 1280,
    "h": 1280
   },
