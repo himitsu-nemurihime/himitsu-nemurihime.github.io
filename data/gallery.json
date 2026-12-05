@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:tiru": 511,
-  "sfw:sefi": 522,
-  "sfw:lilia": 691,
+  "sfw:tiru": 515,
+  "sfw:sefi": 527,
+  "sfw:lilia": 692,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -3100,6 +3100,19 @@
    "h": 1280
   },
   {
+   "id": "c8848e4a5804",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#セフィリア 7",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/sefi/c8848e4a5804.webp",
+   "thumb": "img/g/sfw/sefi/c8848e4a5804_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "b369d92473d2",
    "char": "tiru",
    "nsfw": false,
@@ -3109,6 +3122,19 @@
    "date": "2026-11-23",
    "src": "img/g/sfw/tiru/b369d92473d2.webp",
    "thumb": "img/g/sfw/tiru/b369d92473d2_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b1ecc1848387",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 1,
+   "title": "#セフィリア 4",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/sefi/b1ecc1848387.webp",
+   "thumb": "img/g/sfw/sefi/b1ecc1848387_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -3135,6 +3161,32 @@
    "date": "2026-11-23",
    "src": "img/g/sfw/lilia/9ce2190e0e6e.webp",
    "thumb": "img/g/sfw/lilia/9ce2190e0e6e_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "9bf5957162bc",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#リリア 2",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/lilia/9bf5957162bc.webp",
+   "thumb": "img/g/sfw/lilia/9bf5957162bc_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "94ef30e53f31",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ティルナ",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/tiru/94ef30e53f31.webp",
+   "thumb": "img/g/sfw/tiru/94ef30e53f31_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -3217,6 +3269,19 @@
    "h": 1280
   },
   {
+   "id": "64f5ad4cda6e",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#セフィリア",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/sefi/64f5ad4cda6e.webp",
+   "thumb": "img/g/sfw/sefi/64f5ad4cda6e_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "62f6d45b1d66",
    "char": "sefi",
    "nsfw": false,
@@ -3239,6 +3304,32 @@
    "date": "2026-11-23",
    "src": "img/g/sfw/tiru/58efd51ddf62.webp",
    "thumb": "img/g/sfw/tiru/58efd51ddf62_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "5496c7dbd731",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ティルナ 2",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/tiru/5496c7dbd731.webp",
+   "thumb": "img/g/sfw/tiru/5496c7dbd731_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "52f0d166f36b",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#セフィリア 6",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/sefi/52f0d166f36b.webp",
+   "thumb": "img/g/sfw/sefi/52f0d166f36b_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -3282,6 +3373,19 @@
    "h": 1280
   },
   {
+   "id": "42ac4ff9a1b8",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#セフィリア 2",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/sefi/42ac4ff9a1b8.webp",
+   "thumb": "img/g/sfw/sefi/42ac4ff9a1b8_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
    "id": "397865a257cb",
    "char": "lilia",
    "nsfw": false,
@@ -3291,6 +3395,32 @@
    "date": "2026-11-23",
    "src": "img/g/sfw/lilia/397865a257cb.webp",
    "thumb": "img/g/sfw/lilia/397865a257cb_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "367606b9e8a4",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ティルナ 5",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/tiru/367606b9e8a4.webp",
+   "thumb": "img/g/sfw/tiru/367606b9e8a4_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "35c11120f9c1",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ティルナ 6",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/tiru/35c11120f9c1.webp",
+   "thumb": "img/g/sfw/tiru/35c11120f9c1_t.webp",
    "w": 720,
    "h": 1280
   },
