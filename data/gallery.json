@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:lilia": 700,
+  "sfw:lilia": 701,
+  "sfw:tiru": 526,
   "sfw:sefi": 535,
-  "sfw:tiru": 525,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -55,6 +55,19 @@
    "src": "img/g/sfw/lilia/f7532ca79fce.webp",
    "thumb": "img/g/sfw/lilia/f7532ca79fce_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "f2efd12f3548",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子柄のラッピング一式で、プレゼント",
+   "date": "2026-12-06",
+   "src": "img/g/sfw/tiru/f2efd12f3548.webp",
+   "thumb": "img/g/sfw/tiru/f2efd12f3548_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
@@ -302,6 +315,19 @@
    "src": "img/g/sfw/lilia/5c0ef28b67b6.webp",
    "thumb": "img/g/sfw/lilia/5c0ef28b67b6_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "54f84321076b",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪の舞う夕暮れの温泉街で浴衣の足を止めて",
+   "date": "2026-12-06",
+   "src": "img/g/sfw/lilia/54f84321076b.webp",
+   "thumb": "img/g/sfw/lilia/54f84321076b_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
