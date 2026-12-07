@@ -23,14 +23,27 @@
   }
  },
  "counts": {
-  "sfw:lilia": 699,
-  "sfw:sefi": 534,
-  "sfw:tiru": 523,
+  "sfw:lilia": 700,
+  "sfw:sefi": 535,
+  "sfw:tiru": 525,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
  "held": 854,
  "items": [
+  {
+   "id": "fa2642d9e0de",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の海辺の牡蠣小屋。炭火の網の上で牡蠣がぱかっと口をあけ、リリアが軍手の手で長いトングを持って一つつまみ上げ、湯気の",
+   "date": "2026-12-06",
+   "src": "img/g/sfw/lilia/fa2642d9e0de.webp",
+   "thumb": "img/g/sfw/lilia/fa2642d9e0de_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "f7532ca79fce",
    "char": "lilia",
@@ -240,6 +253,19 @@
    "h": 1280
   },
   {
+   "id": "779919765453",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の古い音楽喫茶の奥、音の日。セフィリアが大きな金色のラッパの蓄音機に針を落とし、ラッパの口から流れ出したやわらかい",
+   "date": "2026-12-06",
+   "src": "img/g/sfw/sefi/779919765453.webp",
+   "thumb": "img/g/sfw/sefi/779919765453_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "6f1266123fc2",
    "char": "sefi",
    "nsfw": false,
@@ -292,6 +318,19 @@
    "h": 1280
   },
   {
+   "id": "34362f354523",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の温泉宿の遊戯室の卓球台。浴衣のティルナがぴょんと跳び上がって全力のスマッシュを打ち、台の向こうのセフィリアは目を",
+   "date": "2026-12-06",
+   "src": "img/g/sfw/tiru/34362f354523.webp",
+   "thumb": "img/g/sfw/tiru/34362f354523_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "25932dc49dac",
    "char": "tiru",
    "nsfw": false,
@@ -315,6 +354,19 @@
    "src": "img/g/sfw/lilia/0a5e1cb18a63.webp",
    "thumb": "img/g/sfw/lilia/0a5e1cb18a63_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "025e76839881",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の小さなペットショップのふれあいコーナー。ティルナが両手でそっと包んだ小さな木のおわんの中で、茶色いハムスターがま",
+   "date": "2026-12-06",
+   "src": "img/g/sfw/tiru/025e76839881.webp",
+   "thumb": "img/g/sfw/tiru/025e76839881_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
