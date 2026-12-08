@@ -25,11 +25,11 @@
  "counts": {
   "sfw:lilia": 709,
   "sfw:tiru": 530,
-  "sfw:sefi": 541,
+  "sfw:sefi": 542,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 861,
+ "held": 862,
  "items": [
   {
    "id": "bd7c453e9e55",
@@ -80,6 +80,19 @@
    "date": "2026-12-08",
    "src": "img/g/sfw/tiru/64c81aa93928.webp",
    "thumb": "img/g/sfw/tiru/64c81aa93928_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "3f5f231fd3bd",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "定時 漫画動画 毎朝ひとつずつふえる玄関の雪うさぎ",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/sefi/3f5f231fd3bd.webp",
+   "thumb": "img/g/sfw/sefi/3f5f231fd3bd_t.webp",
    "w": 720,
    "h": 1280
   },
