@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,118 @@
   }
  },
  "counts": {
-  "sfw:lilia": 705,
-  "sfw:sefi": 539,
-  "sfw:tiru": 528,
+  "sfw:lilia": 709,
+  "sfw:tiru": 530,
+  "sfw:sefi": 541,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 858,
+ "held": 861,
  "items": [
+  {
+   "id": "bd7c453e9e55",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の町の小さな自動車の整備工場。黒い作業着のつなぎのリリアが、青い車のそばの床にあおむけに寝そべり、片手にレンチを持",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/lilia/bd7c453e9e55.webp",
+   "thumb": "img/g/sfw/lilia/bd7c453e9e55_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "78be7f5a1891",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夜の窓辺の黒い革のソファ。リリアが大きなクッションにもたれて膝を立て、ハードカバーの本を顔の前で開き、表情を変えない",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/lilia/78be7f5a1891.webp",
+   "thumb": "img/g/sfw/lilia/78be7f5a1891_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "6dc49b8b66fb",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "晴れた朝の空の下。リリアの麦わらのつば広の帽子の上に小さな青い鳥がちょこんととまり、リリアは表情を変えないまま上目づかい",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/lilia/6dc49b8b66fb.webp",
+   "thumb": "img/g/sfw/lilia/6dc49b8b66fb_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "64c81aa93928",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の畑。冬野菜収穫の頃、ティルナが抜いたばかりの太い大根を両腕でかかえて、ならんだ葉もの野菜の畝の前で、大口をあ",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/tiru/64c81aa93928.webp",
+   "thumb": "img/g/sfw/tiru/64c81aa93928_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "2b3c0df46cb4",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの朝の港。漁船の並ぶ岸壁で、セフィリアが青いミトンの両手に小さな赤いカニをそっとのせて、目を丸くして小さく声をあげ",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/sefi/2b3c0df46cb4.webp",
+   "thumb": "img/g/sfw/sefi/2b3c0df46cb4_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "12ce2f20fb5a",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の町のボルダリングジム。カラフルな突起の並ぶ壁のいちばん上でティルナが片手をはなして大きな口で手をふり、まん中あた",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/lilia/12ce2f20fb5a.webp",
+   "thumb": "img/g/sfw/lilia/12ce2f20fb5a_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0c06a8bc9147",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "夜の川の灯り流し。藤色の花柄の浴衣のセフィリアが川の浅瀬に膝をついて身をかがめ、灯した提灯を両手でそっと水面へおろし、遠",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/sefi/0c06a8bc9147.webp",
+   "thumb": "img/g/sfw/sefi/0c06a8bc9147_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "04c7b012c5bf",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬晴れの昼の湖のほとり。3人でテントを立てようとして、ティルナが大きなテントの布を広げたとたん風にあおられて、布ごと頭か",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/tiru/04c7b012c5bf.webp",
+   "thumb": "img/g/sfw/tiru/04c7b012c5bf_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "e5907ca1fba9",
    "char": "lilia",
