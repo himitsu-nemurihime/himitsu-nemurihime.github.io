@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,118 @@
   }
  },
  "counts": {
-  "sfw:tiru": 535,
-  "sfw:sefi": 546,
-  "sfw:lilia": 717,
+  "sfw:lilia": 722,
+  "sfw:tiru": 537,
+  "sfw:sefi": 547,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 866,
+ "held": 868,
  "items": [
+  {
+   "id": "e80f19ee52de",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼のいちご狩りのビニールハウス。ティルナはかごに山もりのいちごを両手でかかげて「とったどー！」とはしゃぎ、セフィリア",
+   "date": "2026-12-09",
+   "src": "img/g/sfw/lilia/e80f19ee52de.webp",
+   "thumb": "img/g/sfw/lilia/e80f19ee52de_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "dc3ac0b2d4f6",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼の猫カフェの大きなソファ。リリアが横向きに寝そべって頬づえをつき、あごの下に黒い子猫、腰の上と胸の前に茶トラの子猫",
+   "date": "2026-12-09",
+   "src": "img/g/sfw/lilia/dc3ac0b2d4f6.webp",
+   "thumb": "img/g/sfw/lilia/dc3ac0b2d4f6_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "d48a4d3aba7f",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "朝いちばんのゲレンデのてっぺん。黄色いスキーウェアのティルナがゴーグルをおでこへ押し上げ、片手にストックを持ったまま、も",
+   "date": "2026-12-09",
+   "src": "img/g/sfw/tiru/d48a4d3aba7f.webp",
+   "thumb": "img/g/sfw/tiru/d48a4d3aba7f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b42cb77fbd07",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のお正月すごろくを作るプロンプト",
+   "date": "2026-12-09",
+   "src": "img/g/sfw/tiru/b42cb77fbd07.webp",
+   "thumb": "img/g/sfw/tiru/b42cb77fbd07_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "8fc43741cd70",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の朝の駅のホーム。白い蒸気をあげる黒い機関車の前で、旅じたくの3人がこちらに手袋の手を振る。ティルナは大きなトランクを",
+   "date": "2026-12-09",
+   "src": "img/g/sfw/lilia/8fc43741cd70.webp",
+   "thumb": "img/g/sfw/lilia/8fc43741cd70_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "78caced0b65c",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の部屋の大きなビーズクッション。リリアが体ごと沈みこむように横向きに寝そべって、両手で持った携帯ゲーム機の画面を表",
+   "date": "2026-12-09",
+   "src": "img/g/sfw/lilia/78caced0b65c.webp",
+   "thumb": "img/g/sfw/lilia/78caced0b65c_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "41d4ae588e22",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪の朝のお城の中庭で剣をまっすぐ空へ向け",
+   "date": "2026-12-09",
+   "src": "img/g/sfw/lilia/41d4ae588e22.webp",
+   "thumb": "img/g/sfw/lilia/41d4ae588e22_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "21d1a525763f",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "白い息の朝にちなんで、白い息とニット帽と",
+   "date": "2026-12-09",
+   "src": "img/g/sfw/sefi/21d1a525763f.webp",
+   "thumb": "img/g/sfw/sefi/21d1a525763f_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "f2c667a04685",
    "char": "tiru",
