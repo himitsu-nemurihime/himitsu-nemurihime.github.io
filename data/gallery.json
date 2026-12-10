@@ -23,13 +23,13 @@
   }
  },
  "counts": {
-  "sfw:lilia": 722,
+  "sfw:lilia": 724,
   "sfw:tiru": 537,
-  "sfw:sefi": 548,
+  "sfw:sefi": 549,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 868,
+ "held": 869,
  "items": [
   {
    "id": "e80f19ee52de",
@@ -106,6 +106,19 @@
    "date": "2026-12-09",
    "src": "img/g/sfw/lilia/78caced0b65c.webp",
    "thumb": "img/g/sfw/lilia/78caced0b65c_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "574dbef3ab8a",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夜のこたつのある和室。セフィリアがこたつ布団に足を入れたまま、畳の上の水玉の座布団に頭をのせて横向きに寝落ちし、両手",
+   "date": "2026-12-09",
+   "src": "img/g/sfw/sefi/574dbef3ab8a.webp",
+   "thumb": "img/g/sfw/sefi/574dbef3ab8a_t.webp",
    "w": 1280,
    "h": 720
   },
@@ -4166,6 +4179,19 @@
    "h": 1280
   },
   {
+   "id": "86c452061bc8",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#リリア 5",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/lilia/86c452061bc8.webp",
+   "thumb": "img/g/sfw/lilia/86c452061bc8_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "7fe42ef0e64a",
    "char": "sefi",
    "nsfw": false,
@@ -4202,6 +4228,19 @@
    "src": "img/g/sfw/lilia/78b81af7c044.webp",
    "thumb": "img/g/sfw/lilia/78b81af7c044_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "781068e3b50e",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": 1,
+   "title": "#リリア 3",
+   "date": "2026-11-23",
+   "src": "img/g/sfw/lilia/781068e3b50e.webp",
+   "thumb": "img/g/sfw/lilia/781068e3b50e_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
