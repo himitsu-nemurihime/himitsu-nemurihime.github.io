@@ -24,7 +24,7 @@
  },
  "counts": {
   "sfw:lilia": 726,
-  "sfw:tiru": 540,
+  "sfw:tiru": 541,
   "sfw:sefi": 551,
   "sfw:three": 12
  },
@@ -145,6 +145,19 @@
    "date": "2026-12-09",
    "src": "img/g/sfw/lilia/dc3ac0b2d4f6.webp",
    "thumb": "img/g/sfw/lilia/dc3ac0b2d4f6_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "d593964df0c6",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夜のキャンプ場。ティルナが青緑の寝袋に腰までくるまって草の上に座り、天の川の空を流れる流れ星を片手でまっすぐ指さして",
+   "date": "2026-12-09",
+   "src": "img/g/sfw/tiru/d593964df0c6.webp",
+   "thumb": "img/g/sfw/tiru/d593964df0c6_t.webp",
    "w": 1280,
    "h": 720
   },
