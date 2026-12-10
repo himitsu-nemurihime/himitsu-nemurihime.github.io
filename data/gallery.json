@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,27 @@
   }
  },
  "counts": {
+  "sfw:tiru": 538,
   "sfw:lilia": 724,
-  "sfw:tiru": 537,
   "sfw:sefi": 549,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
  "held": 869,
  "items": [
+  {
+   "id": "5df120afa20f",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "凍った湖の朝、緑のテントの入り口。緑のポンポンのニット帽に緑のダウン、赤いチェックのマフラーのティルナが雪に腰かけ、赤い",
+   "date": "2026-12-10",
+   "src": "img/g/sfw/tiru/5df120afa20f.webp",
+   "thumb": "img/g/sfw/tiru/5df120afa20f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "e80f19ee52de",
    "char": "lilia",
