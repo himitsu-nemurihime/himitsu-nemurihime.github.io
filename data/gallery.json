@@ -25,7 +25,7 @@
  "counts": {
   "sfw:lilia": 722,
   "sfw:tiru": 537,
-  "sfw:sefi": 547,
+  "sfw:sefi": 548,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -198,6 +198,19 @@
    "src": "img/g/sfw/tiru/ad77b1338318.webp",
    "thumb": "img/g/sfw/tiru/ad77b1338318_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8b4470a0e04f",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 洋館いっぱいにうちの子のプロジェクション",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/sefi/8b4470a0e04f.webp",
+   "thumb": "img/g/sfw/sefi/8b4470a0e04f_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
