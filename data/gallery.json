@@ -25,7 +25,7 @@
  "counts": {
   "sfw:lilia": 725,
   "sfw:tiru": 538,
-  "sfw:sefi": 549,
+  "sfw:sefi": 550,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -54,6 +54,19 @@
    "date": "2026-12-10",
    "src": "img/g/sfw/tiru/5df120afa20f.webp",
    "thumb": "img/g/sfw/tiru/5df120afa20f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0fa2574eb377",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 冬のカフェの窓辺でドーナツをほおばってク",
+   "date": "2026-12-10",
+   "src": "img/g/sfw/sefi/0fa2574eb377.webp",
+   "thumb": "img/g/sfw/sefi/0fa2574eb377_t.webp",
    "w": 720,
    "h": 1280
   },
