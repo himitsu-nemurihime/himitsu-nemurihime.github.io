@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:lilia": 726,
+  "sfw:lilia": 727,
+  "sfw:sefi": 553,
   "sfw:tiru": 542,
-  "sfw:sefi": 551,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -42,6 +42,19 @@
    "src": "img/g/sfw/lilia/ffb46e313ea7.webp",
    "thumb": "img/g/sfw/lilia/ffb46e313ea7_t.webp",
    "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "d8de1b91d8df",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜の屋台のおでん屋ののれんの中。長椅子に3人で並んで座り、ティルナが熱い大根を箸で持ち上げてふうふうしすぎて湯気で前",
+   "date": "2026-12-10",
+   "src": "img/g/sfw/sefi/d8de1b91d8df.webp",
+   "thumb": "img/g/sfw/sefi/d8de1b91d8df_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
@@ -84,6 +97,19 @@
    "h": 1280
   },
   {
+   "id": "8bae0fc5971f",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夕方の古いレコード店。レコードの棚の前で、灰色のダッフルコートに黒と白のボーダーのマフラーのリリアが、大きな黒いヘッ",
+   "date": "2026-12-10",
+   "src": "img/g/sfw/lilia/8bae0fc5971f.webp",
+   "thumb": "img/g/sfw/lilia/8bae0fc5971f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "5df120afa20f",
    "char": "tiru",
    "nsfw": false,
@@ -106,6 +132,19 @@
    "date": "2026-12-10",
    "src": "img/g/sfw/sefi/50cbf1935362.webp",
    "thumb": "img/g/sfw/sefi/50cbf1935362_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "30a91119d8c5",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年賀状を書き始める頃にちなんで、年賀はが",
+   "date": "2026-12-10",
+   "src": "img/g/sfw/sefi/30a91119d8c5.webp",
+   "thumb": "img/g/sfw/sefi/30a91119d8c5_t.webp",
    "w": 720,
    "h": 1280
   },
