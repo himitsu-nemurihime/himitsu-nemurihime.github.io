@@ -23,13 +23,13 @@
   }
  },
  "counts": {
-  "sfw:lilia": 725,
-  "sfw:tiru": 538,
-  "sfw:sefi": 550,
+  "sfw:lilia": 726,
+  "sfw:tiru": 540,
+  "sfw:sefi": 551,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 869,
+ "held": 871,
  "items": [
   {
    "id": "ffb46e313ea7",
@@ -45,6 +45,45 @@
    "h": 1280
   },
   {
+   "id": "c5752675db0f",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬晴れの昼の駐車場。黒いジャージの上着にボーダーの服のリリアが、片手で泡だらけの青い車をごしごし洗いながら、もう片方の手",
+   "date": "2026-12-10",
+   "src": "img/g/sfw/lilia/c5752675db0f.webp",
+   "thumb": "img/g/sfw/lilia/c5752675db0f_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "a4589e4e7977",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夜の家のたこ焼きパーティー。テーブルの真ん中のたこ焼き器の前で、ティルナが竹ぐしを両手に持ってうまく返せずにまん丸を",
+   "date": "2026-12-10",
+   "src": "img/g/sfw/tiru/a4589e4e7977.webp",
+   "thumb": "img/g/sfw/tiru/a4589e4e7977_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "9d68d84e5466",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "晴れた昼の公園の並木道。青いダウンに白いパーカー、黄色い星柄のスカートのティルナが、ハートの風船のひもを片手で高くかかげ",
+   "date": "2026-12-10",
+   "src": "img/g/sfw/tiru/9d68d84e5466.webp",
+   "thumb": "img/g/sfw/tiru/9d68d84e5466_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "5df120afa20f",
    "char": "tiru",
    "nsfw": false,
@@ -54,6 +93,19 @@
    "date": "2026-12-10",
    "src": "img/g/sfw/tiru/5df120afa20f.webp",
    "thumb": "img/g/sfw/tiru/5df120afa20f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "50cbf1935362",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夜の街の屋外スケートリンク。青いイルミネーションの木に囲まれたリンクで、白いダッフルコートに青いチェックのスカートの",
+   "date": "2026-12-10",
+   "src": "img/g/sfw/sefi/50cbf1935362.webp",
+   "thumb": "img/g/sfw/sefi/50cbf1935362_t.webp",
    "w": 720,
    "h": 1280
   },
