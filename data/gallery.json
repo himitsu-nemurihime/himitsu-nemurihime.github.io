@@ -24,7 +24,7 @@
  },
  "counts": {
   "sfw:lilia": 726,
-  "sfw:tiru": 541,
+  "sfw:tiru": 542,
   "sfw:sefi": 551,
   "sfw:three": 12
  },
@@ -367,6 +367,19 @@
    "src": "img/g/sfw/lilia/6dc49b8b66fb.webp",
    "thumb": "img/g/sfw/lilia/6dc49b8b66fb_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "6d5a9308bcd9",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 冬の朝のレッスン室で片脚を高く上げるアラ",
+   "date": "2026-12-08",
+   "src": "img/g/sfw/tiru/6d5a9308bcd9.webp",
+   "thumb": "img/g/sfw/tiru/6d5a9308bcd9_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
