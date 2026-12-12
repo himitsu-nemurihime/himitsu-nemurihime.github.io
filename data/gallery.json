@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
+  "sfw:sefi": 556,
+  "sfw:tiru": 547,
   "sfw:lilia": 729,
-  "sfw:tiru": 544,
-  "sfw:sefi": 555,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 878,
+ "held": 881,
  "items": [
+  {
+   "id": "6edfcbd06f4c",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "石畳の道で猫に懐かれ、腕の中で丸くなられて動けなくなる",
+   "date": "2026-12-12",
+   "src": "img/g/sfw/sefi/6edfcbd06f4c.webp",
+   "thumb": "img/g/sfw/sefi/6edfcbd06f4c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "5c8399eee244",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夕方の雪の丘のそり遊び。一台の赤い木のそりに3人で縦にぎゅうぎゅうに乗って坂をすべり降り、前のティルナが両腕を空に上",
+   "date": "2026-12-12",
+   "src": "img/g/sfw/tiru/5c8399eee244.webp",
+   "thumb": "img/g/sfw/tiru/5c8399eee244_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "3f2deba1513c",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼の中華街の通り。赤いちょうちんの下で、ティルナが買ったばかりの大きな肉まんを両手でふたつに割り、もくもく立ちのぼる",
+   "date": "2026-12-12",
+   "src": "img/g/sfw/tiru/3f2deba1513c.webp",
+   "thumb": "img/g/sfw/tiru/3f2deba1513c_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "34fb635056d0",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬晴れの昼のバッティングセンターの打席。緑のスタジアムジャンパーに黒いショートパンツ、赤いヘルメットのチルが、思いきりふ",
+   "date": "2026-12-12",
+   "src": "img/g/sfw/tiru/34fb635056d0.webp",
+   "thumb": "img/g/sfw/tiru/34fb635056d0_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "be48ae696596",
    "char": "lilia",
