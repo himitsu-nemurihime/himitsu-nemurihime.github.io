@@ -24,12 +24,12 @@
  },
  "counts": {
   "sfw:tiru": 557,
-  "sfw:sefi": 566,
-  "sfw:lilia": 740,
+  "sfw:sefi": 567,
+  "sfw:lilia": 741,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 913,
+ "held": 915,
  "items": [
   {
    "id": "e126cecbbae0",
@@ -41,6 +41,19 @@
    "date": "2026-12-13",
    "src": "img/g/sfw/tiru/e126cecbbae0.webp",
    "thumb": "img/g/sfw/tiru/e126cecbbae0_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "d82c7dd4eee6",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪の夜の時計塔のアーチの下でランタンに手",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/sefi/d82c7dd4eee6.webp",
+   "thumb": "img/g/sfw/sefi/d82c7dd4eee6_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -146,6 +159,19 @@
    "src": "img/g/sfw/sefi/5172e141b659.webp",
    "thumb": "img/g/sfw/sefi/5172e141b659_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "4493d969b9f1",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子の冬の壁紙3枚を作るプロンプト（",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/lilia/4493d969b9f1.webp",
+   "thumb": "img/g/sfw/lilia/4493d969b9f1_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
