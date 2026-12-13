@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:tiru": 555,
+  "sfw:tiru": 556,
   "sfw:sefi": 566,
-  "sfw:lilia": 736,
+  "sfw:lilia": 739,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -188,6 +188,45 @@
    "h": 1280
   },
   {
+   "id": "ce7ed9afb9ec",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "漢字の日にちなんで、大きな筆と半紙、墨と",
+   "date": "2026-12-12",
+   "src": "img/g/sfw/lilia/ce7ed9afb9ec.webp",
+   "thumb": "img/g/sfw/lilia/ce7ed9afb9ec_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "bd15e4ecc7a7",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の霧の朝の牧場で、搾りたてのミルクのブリキのバケツを両手で重そうに運び、こぼれそうになって振り返る。白い息",
+   "date": "2026-12-12",
+   "src": "img/g/sfw/tiru/bd15e4ecc7a7.webp",
+   "thumb": "img/g/sfw/tiru/bd15e4ecc7a7_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a864a6b568d6",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼のチョコレートの店の奥のテーブル。まん中で流れ落ちるチョコレートの小さな噴水を3人で囲み、ティルナは串にいちごを縦",
+   "date": "2026-12-12",
+   "src": "img/g/sfw/lilia/a864a6b568d6.webp",
+   "thumb": "img/g/sfw/lilia/a864a6b568d6_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "6edfcbd06f4c",
    "char": "sefi",
    "nsfw": false,
@@ -210,6 +249,19 @@
    "date": "2026-12-12",
    "src": "img/g/sfw/tiru/5c8399eee244.webp",
    "thumb": "img/g/sfw/tiru/5c8399eee244_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "42742c6f0a25",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の公園の大きなふわふわドームのトランポリン。リリアがまっすぐ立った姿勢のまま空高く跳び上がり、長い髪とコートの",
+   "date": "2026-12-12",
+   "src": "img/g/sfw/lilia/42742c6f0a25.webp",
+   "thumb": "img/g/sfw/lilia/42742c6f0a25_t.webp",
    "w": 720,
    "h": 1280
   },
