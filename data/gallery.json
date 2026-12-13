@@ -23,7 +23,7 @@
   }
  },
  "counts": {
-  "sfw:sefi": 556,
+  "sfw:sefi": 557,
   "sfw:tiru": 547,
   "sfw:lilia": 729,
   "sfw:three": 12
@@ -4084,6 +4084,19 @@
    "date": "2026-11-24",
    "src": "img/g/sfw/sefi/c1f907bb44ba.webp",
    "thumb": "img/g/sfw/sefi/c1f907bb44ba_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "89a97dc046ae",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#セフィリア 2",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/sefi/89a97dc046ae.webp",
+   "thumb": "img/g/sfw/sefi/89a97dc046ae_t.webp",
    "w": 720,
    "h": 1280
   },
