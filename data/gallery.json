@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,170 @@
   }
  },
  "counts": {
-  "sfw:sefi": 557,
-  "sfw:tiru": 547,
-  "sfw:lilia": 729,
+  "sfw:tiru": 555,
+  "sfw:sefi": 566,
+  "sfw:lilia": 736,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 890,
+ "held": 913,
  "items": [
+  {
+   "id": "e126cecbbae0",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#17時からは偶像崇拝 3",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/tiru/e126cecbbae0.webp",
+   "thumb": "img/g/sfw/tiru/e126cecbbae0_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "c9f9de310b5b",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#大予想！今年の漢字！ 2",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/sefi/c9f9de310b5b.webp",
+   "thumb": "img/g/sfw/sefi/c9f9de310b5b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b25c546ce868",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ヤバドル 2",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/sefi/b25c546ce868.webp",
+   "thumb": "img/g/sfw/sefi/b25c546ce868_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a56633a38a17",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ヤバドル 3",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/tiru/a56633a38a17.webp",
+   "thumb": "img/g/sfw/tiru/a56633a38a17_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "9dc1aafb806b",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#忠臣蔵 3",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/tiru/9dc1aafb806b.webp",
+   "thumb": "img/g/sfw/tiru/9dc1aafb806b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "68c4d6ad4c69",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ヤバドル",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/lilia/68c4d6ad4c69.webp",
+   "thumb": "img/g/sfw/lilia/68c4d6ad4c69_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "57e2ec83a312",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#大予想！今年の漢字！ 3",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/tiru/57e2ec83a312.webp",
+   "thumb": "img/g/sfw/tiru/57e2ec83a312_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "54344e81241a",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#17時からは偶像崇拝",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/lilia/54344e81241a.webp",
+   "thumb": "img/g/sfw/lilia/54344e81241a_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "5172e141b659",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#忠臣蔵 2",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/sefi/5172e141b659.webp",
+   "thumb": "img/g/sfw/sefi/5172e141b659_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "41775f75ce13",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#忠臣蔵",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/lilia/41775f75ce13.webp",
+   "thumb": "img/g/sfw/lilia/41775f75ce13_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "3a679a70bbaf",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#17時からは偶像崇拝 2",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/sefi/3a679a70bbaf.webp",
+   "thumb": "img/g/sfw/sefi/3a679a70bbaf_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "18e75f1b375e",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#大予想！今年の漢字！",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/lilia/18e75f1b375e.webp",
+   "thumb": "img/g/sfw/lilia/18e75f1b375e_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "6edfcbd06f4c",
    "char": "sefi",
@@ -97,6 +253,32 @@
    "h": 1280
   },
   {
+   "id": "af46d434d412",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の小さな毛糸屋さん。壁いちめんの棚に色とりどりの毛糸玉がぎっしり並ぶなか、ティルナが毛糸玉をひとつ胸に抱えたまま、",
+   "date": "2026-12-11",
+   "src": "img/g/sfw/sefi/af46d434d412.webp",
+   "thumb": "img/g/sfw/sefi/af46d434d412_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "ae026391ee16",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝のやわらかな光が差す紅茶の時間。水色のしま模様のブラウスに紺のしま模様のベスト、ピンクのリボンと花の髪飾りのセフィ",
+   "date": "2026-12-11",
+   "src": "img/g/sfw/sefi/ae026391ee16.webp",
+   "thumb": "img/g/sfw/sefi/ae026391ee16_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "a7e2063cbd47",
    "char": "tiru",
    "nsfw": false,
@@ -106,6 +288,19 @@
    "date": "2026-12-11",
    "src": "img/g/sfw/tiru/a7e2063cbd47.webp",
    "thumb": "img/g/sfw/tiru/a7e2063cbd47_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "6caa925fb60b",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の山のキャンプ場。切り株の上で、赤いチェックのネルシャツにカーキのベスト、ベージュのショートパンツ、黒いタイツ",
+   "date": "2026-12-11",
+   "src": "img/g/sfw/tiru/6caa925fb60b.webp",
+   "thumb": "img/g/sfw/tiru/6caa925fb60b_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -160,6 +355,19 @@
    "thumb": "img/g/sfw/tiru/14d28420a8d9_t.webp",
    "w": 1280,
    "h": 1280
+  },
+  {
+   "id": "057cab36cb1d",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の澄んだ夜空にちなんで、毛糸のマフラー",
+   "date": "2026-12-11",
+   "src": "img/g/sfw/lilia/057cab36cb1d.webp",
+   "thumb": "img/g/sfw/lilia/057cab36cb1d_t.webp",
+   "w": 1280,
+   "h": 720
   },
   {
    "id": "ffb46e313ea7",
@@ -4049,6 +4257,19 @@
    "h": 1280
   },
   {
+   "id": "d4bb542cd5a9",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#セフィリア",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/sefi/d4bb542cd5a9.webp",
+   "thumb": "img/g/sfw/sefi/d4bb542cd5a9_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "cb8a1ab9fb77",
    "char": "tiru",
    "nsfw": false,
@@ -4075,6 +4296,19 @@
    "h": 1280
   },
   {
+   "id": "ca141944080f",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ティルナ",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/tiru/ca141944080f.webp",
+   "thumb": "img/g/sfw/tiru/ca141944080f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "c1f907bb44ba",
    "char": "sefi",
    "nsfw": false,
@@ -4097,6 +4331,32 @@
    "date": "2026-11-24",
    "src": "img/g/sfw/sefi/89a97dc046ae.webp",
    "thumb": "img/g/sfw/sefi/89a97dc046ae_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "7fdb022bfeae",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#リリア 3",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/lilia/7fdb022bfeae.webp",
+   "thumb": "img/g/sfw/lilia/7fdb022bfeae_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "7edb79a2cb88",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ティルナ 3",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/tiru/7edb79a2cb88.webp",
+   "thumb": "img/g/sfw/tiru/7edb79a2cb88_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -4179,6 +4439,45 @@
    "h": 1280
   },
   {
+   "id": "5777256aa0fc",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#セフィリア 3",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/sefi/5777256aa0fc.webp",
+   "thumb": "img/g/sfw/sefi/5777256aa0fc_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "4c84163f2c3a",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#セフィリア 4",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/sefi/4c84163f2c3a.webp",
+   "thumb": "img/g/sfw/sefi/4c84163f2c3a_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "3e9026e62c5b",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ティルナ 2",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/tiru/3e9026e62c5b.webp",
+   "thumb": "img/g/sfw/tiru/3e9026e62c5b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "21d3373467cb",
    "char": "sefi",
    "nsfw": false,
@@ -4227,6 +4526,19 @@
    "date": "2026-11-24",
    "src": "img/g/sfw/lilia/0b1952cee1e3.webp",
    "thumb": "img/g/sfw/lilia/0b1952cee1e3_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "06e32adb0866",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#リリア 2",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/lilia/06e32adb0866.webp",
+   "thumb": "img/g/sfw/lilia/06e32adb0866_t.webp",
    "w": 720,
    "h": 1280
   },
