@@ -23,13 +23,13 @@
   }
  },
  "counts": {
-  "sfw:tiru": 570,
-  "sfw:lilia": 754,
-  "sfw:sefi": 579,
+  "sfw:tiru": 573,
+  "sfw:sefi": 583,
+  "sfw:lilia": 757,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 936,
+ "held": 940,
  "items": [
   {
    "id": "f56978ff4970",
@@ -58,6 +58,32 @@
    "h": 1280
   },
   {
+   "id": "d0cc0a5cfffc",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝のお城の厨房。白いコックコートにコック帽のティルナが、いちごをのせたまっ白なケーキのてっぺんに、しぼり袋で生クリー",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/tiru/d0cc0a5cfffc.webp",
+   "thumb": "img/g/sfw/tiru/d0cc0a5cfffc_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "b6926a9af50f",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "ラテンダンスの競技会のソロ演技。真紅のフリンジのドレスのセフィリアがスポットライトの中で両腕を広げてターンし、舞う花びら",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/sefi/b6926a9af50f.webp",
+   "thumb": "img/g/sfw/sefi/b6926a9af50f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "b12b0cdb76b6",
    "char": "tiru",
    "nsfw": false,
@@ -69,6 +95,45 @@
    "thumb": "img/g/sfw/tiru/b12b0cdb76b6_t.webp",
    "w": 1280,
    "h": 720
+  },
+  {
+   "id": "b0599ee3ee6d",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "日暮れが早まる頃の、冬の夕方の古い石の橋の上。黒いロングコートに白いマフラーのリリアが欄干に片手をのせて、川ぞいの街灯が",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/lilia/b0599ee3ee6d.webp",
+   "thumb": "img/g/sfw/lilia/b0599ee3ee6d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a8acf0f7f091",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "年の暮れの昼の古い家の軒下。たすきがけをした水色の着物のセフィリアが、皮をむいたつやつやの柿をひもに結んで竹の竿につるし",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/sefi/a8acf0f7f091.webp",
+   "thumb": "img/g/sfw/sefi/a8acf0f7f091_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "989925551d57",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬晴れの昼の植物園の芝生の上。大きなレジャーシートに3人が輪になって座り、ティルナがセフィリアの長い髪を三つ編みに編み、",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/lilia/989925551d57.webp",
+   "thumb": "img/g/sfw/lilia/989925551d57_t.webp",
+   "w": 720,
+   "h": 1280
   },
   {
    "id": "975c24aa92d9",
@@ -110,6 +175,19 @@
    "h": 1280
   },
   {
+   "id": "783ed32b5d24",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の動物園のカピバラの温泉。ゆずの浮かぶ湯船に、カピバラたちが目を細めて肩までつかっている前で、ティルナは柵に身を乗",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/tiru/783ed32b5d24.webp",
+   "thumb": "img/g/sfw/tiru/783ed32b5d24_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "6ba2e69923ba",
    "char": "tiru",
    "nsfw": false,
@@ -120,6 +198,32 @@
    "src": "img/g/sfw/tiru/6ba2e69923ba.webp",
    "thumb": "img/g/sfw/tiru/6ba2e69923ba_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "4d1ba0320c40",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 クリスマスの夜にボトルをかかげてシャンパ",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/tiru/4d1ba0320c40.webp",
+   "thumb": "img/g/sfw/tiru/4d1ba0320c40_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "4844e5deb73a",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夕方の古いカメラ店のガラスケースの前。リリアが店主に借りた古い二眼レフカメラを胸の前に抱え、上からのぞくファインダー",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/lilia/4844e5deb73a.webp",
+   "thumb": "img/g/sfw/lilia/4844e5deb73a_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
@@ -175,6 +279,19 @@
    "h": 1280
   },
   {
+   "id": "26f0a6c91e60",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼下がりの宝石店の奥の鑑定台。白い手袋のセフィリアが、ルーペを片手に、トレーの上の青い宝石をのぞきこみ、ランプの光の",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/sefi/26f0a6c91e60.webp",
+   "thumb": "img/g/sfw/sefi/26f0a6c91e60_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "1dd1cf5fb5ec",
    "char": "lilia",
    "nsfw": false,
@@ -185,6 +302,19 @@
    "src": "img/g/sfw/lilia/1dd1cf5fb5ec.webp",
    "thumb": "img/g/sfw/lilia/1dd1cf5fb5ec_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "19430f37bb00",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のクレイアニメのひとコマを作るプ",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/sefi/19430f37bb00.webp",
+   "thumb": "img/g/sfw/sefi/19430f37bb00_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
