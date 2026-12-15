@@ -23,13 +23,13 @@
   }
  },
  "counts": {
-  "sfw:tiru": 575,
-  "sfw:sefi": 584,
-  "sfw:lilia": 758,
+  "sfw:tiru": 576,
+  "sfw:sefi": 585,
+  "sfw:lilia": 760,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 940,
+ "held": 942,
  "items": [
   {
    "id": "f56978ff4970",
@@ -357,6 +357,19 @@
    "h": 1280
   },
   {
+   "id": "f1c573f2c954",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼の町の体育館。リリアが腰を落として両腕をそろえ、飛んできたバレーボールをレシーブで真上へ高く上げて、表情を変えない",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/lilia/f1c573f2c954.webp",
+   "thumb": "img/g/sfw/lilia/f1c573f2c954_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "e126cecbbae0",
    "char": "tiru",
    "nsfw": false,
@@ -431,6 +444,19 @@
    "date": "2026-12-13",
    "src": "img/g/sfw/tiru/c629a3d2fe34.webp",
    "thumb": "img/g/sfw/tiru/c629a3d2fe34_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b90981f6731a",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夜の遊園地。電球がいっぱいに灯ったメリーゴーランドで、白いケープコートに赤いチェックのプリーツスカートのティルナが、",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/tiru/b90981f6731a.webp",
+   "thumb": "img/g/sfw/tiru/b90981f6731a_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -539,6 +565,19 @@
    "h": 720
   },
   {
+   "id": "66110b1fe8f6",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "年の暮れのやわらかい光の中、柳の枝が垂れる前で、白い割烹着に市松の着物のリリアが、葉のついた柳の長い枝を両手で胸の前に持",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/lilia/66110b1fe8f6.webp",
+   "thumb": "img/g/sfw/lilia/66110b1fe8f6_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "57e2ec83a312",
    "char": "tiru",
    "nsfw": false,
@@ -574,6 +613,19 @@
    "date": "2026-12-13",
    "src": "img/g/sfw/sefi/5172e141b659.webp",
    "thumb": "img/g/sfw/sefi/5172e141b659_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "4fc96d6cce3d",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "年の暮れの昼の古い洋館の広間の煤払い。ティルナが脚立のてっぺんで長い竹の先に笹をつけた煤払いの竿をふりまわして天井のほこ",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/sefi/4fc96d6cce3d.webp",
+   "thumb": "img/g/sfw/sefi/4fc96d6cce3d_t.webp",
    "w": 720,
    "h": 1280
   },
