@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:tiru": 573,
-  "sfw:sefi": 583,
-  "sfw:lilia": 757,
+  "sfw:tiru": 575,
+  "sfw:sefi": 584,
+  "sfw:lilia": 758,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -383,6 +383,19 @@
    "h": 1280
   },
   {
+   "id": "db7eaff14e23",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夕方の古いお屋敷の屋根裏部屋。天窓からさしこむオレンジの光の中で、ゴスロリのリリアが古い金色の鍵を胸の前でつまんで見",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/lilia/db7eaff14e23.webp",
+   "thumb": "img/g/sfw/lilia/db7eaff14e23_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "d82c7dd4eee6",
    "char": "sefi",
    "nsfw": false,
@@ -500,6 +513,19 @@
    "h": 1280
   },
   {
+   "id": "7474d3c4b41b",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの朝の洋館の庭。庭師の緑の作業着のセフィリアが、大きな刈りこみばさみを両手で持って、丸く整えた植木の最後の一枝をて",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/sefi/7474d3c4b41b.webp",
+   "thumb": "img/g/sfw/sefi/7474d3c4b41b_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "68c4d6ad4c69",
    "char": "lilia",
    "nsfw": false,
@@ -578,6 +604,19 @@
    "h": 1280
   },
   {
+   "id": "3af4925c8682",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "正月事始めの年の暮れの朝、お城の長い廊下の大きな窓。白い三角巾に黄色いパーカーのティルナが、ぞうきんで窓ガラスをきゅっき",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/tiru/3af4925c8682.webp",
+   "thumb": "img/g/sfw/tiru/3af4925c8682_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "3a679a70bbaf",
    "char": "sefi",
    "nsfw": false,
@@ -587,6 +626,19 @@
    "date": "2026-12-13",
    "src": "img/g/sfw/sefi/3a679a70bbaf.webp",
    "thumb": "img/g/sfw/sefi/3a679a70bbaf_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "23fbdc2720d3",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の路面電車の車庫の見学日。線路が何本も並ぶ車庫の中で、ティルナが緑とクリーム色の古い路面電車の運転台の横の手す",
+   "date": "2026-12-13",
+   "src": "img/g/sfw/tiru/23fbdc2720d3.webp",
+   "thumb": "img/g/sfw/tiru/23fbdc2720d3_t.webp",
    "w": 720,
    "h": 1280
   },
