@@ -24,8 +24,8 @@
  },
  "counts": {
   "sfw:sefi": 587,
-  "sfw:tiru": 578,
-  "sfw:lilia": 762,
+  "sfw:tiru": 579,
+  "sfw:lilia": 764,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -5167,6 +5167,19 @@
    "h": 1280
   },
   {
+   "id": "e5f779ae49cd",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ティルナ 4",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/tiru/e5f779ae49cd.webp",
+   "thumb": "img/g/sfw/tiru/e5f779ae49cd_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "d4bb542cd5a9",
    "char": "sefi",
    "nsfw": false,
@@ -5384,6 +5397,32 @@
    "date": "2026-11-24",
    "src": "img/g/sfw/tiru/3e9026e62c5b.webp",
    "thumb": "img/g/sfw/tiru/3e9026e62c5b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "2efd4327ff76",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#リリア",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/lilia/2efd4327ff76.webp",
+   "thumb": "img/g/sfw/lilia/2efd4327ff76_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "2780a8c8bcb3",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#リリア 4",
+   "date": "2026-11-24",
+   "src": "img/g/sfw/lilia/2780a8c8bcb3.webp",
+   "thumb": "img/g/sfw/lilia/2780a8c8bcb3_t.webp",
    "w": 720,
    "h": 1280
   },
