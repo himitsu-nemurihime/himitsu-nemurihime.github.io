@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:lilia": 769,
-  "sfw:sefi": 590,
-  "sfw:tiru": 581,
+  "sfw:lilia": 770,
+  "sfw:tiru": 583,
+  "sfw:sefi": 591,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -58,6 +58,19 @@
    "h": 1280
   },
   {
+   "id": "bc8ec7cf8358",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夕方の通りの屋台。オレンジのダウンベストのティルナが積み上がった蒸籠のふたを開け、もわっと上がる湯気の中から肉まんを",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/tiru/bc8ec7cf8358.webp",
+   "thumb": "img/g/sfw/tiru/bc8ec7cf8358_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "acdd4692f125",
    "char": "lilia",
    "nsfw": false,
@@ -67,6 +80,32 @@
    "date": "2026-12-16",
    "src": "img/g/sfw/lilia/acdd4692f125.webp",
    "thumb": "img/g/sfw/lilia/acdd4692f125_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "9b15037cb4ef",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の公民館の広いホール。三人で大きな虹色のパラバルーンのふちを持って、いっせいに高く持ち上げたところで、ふくらんだド",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/tiru/9b15037cb4ef.webp",
+   "thumb": "img/g/sfw/tiru/9b15037cb4ef_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "7fd33dcb77f4",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "寝台にうつ伏せのまま腕だけ伸ばして、落ちた本を拾おうとする",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/lilia/7fd33dcb77f4.webp",
+   "thumb": "img/g/sfw/lilia/7fd33dcb77f4_t.webp",
    "w": 1280,
    "h": 720
   },
@@ -107,6 +146,19 @@
    "src": "img/g/sfw/sefi/29791b79b965.webp",
    "thumb": "img/g/sfw/sefi/29791b79b965_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "20ef2a0926d6",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "紙の記念日の冬の夕方、お城の書斎の窓辺。セフィリアが真っ白な紙で折り上げたばかりの折り鶴を手のひらにのせ、首をかしげてふ",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/sefi/20ef2a0926d6.webp",
+   "thumb": "img/g/sfw/sefi/20ef2a0926d6_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
