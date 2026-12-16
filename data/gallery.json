@@ -24,8 +24,8 @@
  },
  "counts": {
   "sfw:sefi": 587,
-  "sfw:tiru": 579,
-  "sfw:lilia": 764,
+  "sfw:lilia": 765,
+  "sfw:tiru": 580,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -58,6 +58,19 @@
    "h": 1280
   },
   {
+   "id": "71f5636c1077",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 初雪の積もった昼にニット帽とダッフルコー",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/lilia/71f5636c1077.webp",
+   "thumb": "img/g/sfw/lilia/71f5636c1077_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "52a95e97507b",
    "char": "tiru",
    "nsfw": false,
@@ -68,6 +81,19 @@
    "src": "img/g/sfw/tiru/52a95e97507b.webp",
    "thumb": "img/g/sfw/tiru/52a95e97507b_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "420b3ec3e038",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子が主役の、冬のナイトパレードの山",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/tiru/420b3ec3e038.webp",
+   "thumb": "img/g/sfw/tiru/420b3ec3e038_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
