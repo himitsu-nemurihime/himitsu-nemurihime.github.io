@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,92 @@
   }
  },
  "counts": {
-  "sfw:sefi": 588,
+  "sfw:lilia": 769,
+  "sfw:sefi": 590,
   "sfw:tiru": 581,
-  "sfw:lilia": 765,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 955,
+ "held": 959,
  "items": [
+  {
+   "id": "f9b6338797cc",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 似顔絵師が描いた、うちの子のカリカチュア",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/lilia/f9b6338797cc.webp",
+   "thumb": "img/g/sfw/lilia/f9b6338797cc_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "ea17048254e4",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "年の暮れの昼の古い寄席。赤い毛せんの高座の座布団に、黒い着物に灰色の羽織のリリアが正座して、閉じた扇子をおはしに見立て、",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/lilia/ea17048254e4.webp",
+   "thumb": "img/g/sfw/lilia/ea17048254e4_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "acdd4692f125",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夜の森のキャンプ場。焚き火のそばのハンモックに横向きに寝そべったリリアが、マシュマロを刺した細い枝を火にかざし、こん",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/lilia/acdd4692f125.webp",
+   "thumb": "img/g/sfw/lilia/acdd4692f125_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "44f62580b4fd",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼の水族館。天井まで青く光る大きな水槽の前で、リリアが両手のひらをガラスにぺたりとつけ、真上をゆっくり通りすぎる大き",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/lilia/44f62580b4fd.webp",
+   "thumb": "img/g/sfw/lilia/44f62580b4fd_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "2e09c16a3401",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 晴れた丘の教会の前で風に舞うベールと白い",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/sefi/2e09c16a3401.webp",
+   "thumb": "img/g/sfw/sefi/2e09c16a3401_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "29791b79b965",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬晴れの昼の古い港の岸壁。ティルナが投げ上げたパンのかけらに、白いカモメがいっせいに集まってきて、ティルナは片手を空へ高",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/sefi/29791b79b965.webp",
+   "thumb": "img/g/sfw/sefi/29791b79b965_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "f6234ac839b9",
    "char": "sefi",
