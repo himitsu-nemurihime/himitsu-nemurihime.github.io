@@ -23,14 +23,27 @@
   }
  },
  "counts": {
-  "sfw:sefi": 587,
+  "sfw:sefi": 588,
+  "sfw:tiru": 581,
   "sfw:lilia": 765,
-  "sfw:tiru": 580,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
  "held": 955,
  "items": [
+  {
+   "id": "f6234ac839b9",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年賀郵便の受付が始まった冬の夕方、石畳の町の赤い丸ポストの横。ワインレッドのケープコートのセフィリアが、リボンでまとめた",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/sefi/f6234ac839b9.webp",
+   "thumb": "img/g/sfw/sefi/f6234ac839b9_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "b2fe1aaf3d46",
    "char": "sefi",
@@ -41,6 +54,19 @@
    "date": "2026-12-15",
    "src": "img/g/sfw/sefi/b2fe1aaf3d46.webp",
    "thumb": "img/g/sfw/sefi/b2fe1aaf3d46_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "99875fda0110",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の公民館の広い板の間。三人で朝から並べた木の板のドミノが、床いっぱいのうずまきになっていて、ティルナが最初の一枚を",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/tiru/99875fda0110.webp",
+   "thumb": "img/g/sfw/tiru/99875fda0110_t.webp",
    "w": 720,
    "h": 1280
   },
