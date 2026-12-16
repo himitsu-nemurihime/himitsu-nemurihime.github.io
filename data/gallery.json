@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
-  "sfw:tiru": 576,
-  "sfw:sefi": 585,
-  "sfw:lilia": 760,
+  "sfw:sefi": 587,
+  "sfw:tiru": 577,
+  "sfw:lilia": 761,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 942,
+ "held": 946,
  "items": [
+  {
+   "id": "b2fe1aaf3d46",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の朝の畑のあぜ道。白い息をはくセフィリアが、黒い土を持ち上げて光る霜柱を茶色のブーツのつま先でそっとふみ、ざくっという",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/sefi/b2fe1aaf3d46.webp",
+   "thumb": "img/g/sfw/sefi/b2fe1aaf3d46_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8556b0e63221",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "年の暮れの夜の古い家の台所の年越しそば打ち。ティルナが大きなのし棒で生地を力いっぱいのばしすぎて、粉をぶわっと舞い上げて",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/sefi/8556b0e63221.webp",
+   "thumb": "img/g/sfw/sefi/8556b0e63221_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "52a95e97507b",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬晴れの朝の凍った湖の上。氷にあけた小さな丸い穴の前にしゃがんだティルナが、短い釣りざおをくいっと引き上げ、糸の先でぴち",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/tiru/52a95e97507b.webp",
+   "thumb": "img/g/sfw/tiru/52a95e97507b_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "1bb7ea786828",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "はじめてのエスカレーターで手すりだけ先に進み、体が斜めに引っ張られて声を上げて笑う",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/lilia/1bb7ea786828.webp",
+   "thumb": "img/g/sfw/lilia/1bb7ea786828_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "f56978ff4970",
    "char": "tiru",
