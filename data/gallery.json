@@ -24,12 +24,12 @@
  },
  "counts": {
   "sfw:sefi": 587,
-  "sfw:tiru": 577,
-  "sfw:lilia": 761,
+  "sfw:tiru": 578,
+  "sfw:lilia": 762,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 946,
+ "held": 955,
  "items": [
   {
    "id": "b2fe1aaf3d46",
@@ -214,6 +214,19 @@
    "h": 1280
   },
   {
+   "id": "95f801581377",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#壁紙 3",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/tiru/95f801581377.webp",
+   "thumb": "img/g/sfw/tiru/95f801581377_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
    "id": "8dc20c585e1d",
    "char": "sefi",
    "nsfw": false,
@@ -290,6 +303,19 @@
    "thumb": "img/g/sfw/lilia/446f81fd987f_t.webp",
    "w": 720,
    "h": 1280
+  },
+  {
+   "id": "3a770031b090",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#壁紙",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/lilia/3a770031b090.webp",
+   "thumb": "img/g/sfw/lilia/3a770031b090_t.webp",
+   "w": 1280,
+   "h": 720
   },
   {
    "id": "302a7ca684a9",
