@@ -23,14 +23,40 @@
   }
  },
  "counts": {
-  "sfw:sefi": 593,
-  "sfw:tiru": 587,
-  "sfw:lilia": 772,
+  "sfw:tiru": 589,
+  "sfw:lilia": 773,
+  "sfw:sefi": 594,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 959,
+ "held": 961,
  "items": [
+  {
+   "id": "f17f50de8f79",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "藍染めの甕に腕まで浸けて、手が青くなるのを確かめる",
+   "date": "2026-12-17",
+   "src": "img/g/sfw/tiru/f17f50de8f79.webp",
+   "thumb": "img/g/sfw/tiru/f17f50de8f79_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "e463b69e62bb",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "回転寿司。流れてくる皿を全部取ろうとして、両手が皿でいっぱいになる",
+   "date": "2026-12-17",
+   "src": "img/g/sfw/lilia/e463b69e62bb.webp",
+   "thumb": "img/g/sfw/lilia/e463b69e62bb_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
   {
    "id": "cef943f82cb2",
    "char": "sefi",
@@ -54,6 +80,19 @@
    "date": "2026-12-17",
    "src": "img/g/sfw/tiru/c1d961a23646.webp",
    "thumb": "img/g/sfw/tiru/c1d961a23646_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "c1c8f196d64f",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼の大きな屋内の遊び場のボールプール。ティルナが色とりどりのボールに首までうまって、赤いボールを両手で頭の上にかかげ",
+   "date": "2026-12-17",
+   "src": "img/g/sfw/tiru/c1c8f196d64f.webp",
+   "thumb": "img/g/sfw/tiru/c1c8f196d64f_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -82,6 +121,19 @@
    "thumb": "img/g/sfw/sefi/79f8b9598603_t.webp",
    "w": 720,
    "h": 1280
+  },
+  {
+   "id": "57811537f2dd",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夜、王宮の広間のクリスマスツリーの下。セフィリアがじゅうたんにうつぶせに寝そべってほおづえをつき、両脚をぱたぱたさせ",
+   "date": "2026-12-17",
+   "src": "img/g/sfw/sefi/57811537f2dd.webp",
+   "thumb": "img/g/sfw/sefi/57811537f2dd_t.webp",
+   "w": 1280,
+   "h": 720
   },
   {
    "id": "502c9cec464a",
