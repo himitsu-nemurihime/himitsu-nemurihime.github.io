@@ -23,8 +23,8 @@
   }
  },
  "counts": {
-  "sfw:lilia": 770,
-  "sfw:tiru": 583,
+  "sfw:lilia": 771,
+  "sfw:tiru": 584,
   "sfw:sefi": 591,
   "sfw:three": 12
  },
@@ -175,6 +175,19 @@
    "h": 1280
   },
   {
+   "id": "ed3d8696f88d",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝の森。霜で白くなった枝の下で、差し出したティルナの指先に青い小鳥がちょこんととまって首をかしげる。ティルナは白い息",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/tiru/ed3d8696f88d.webp",
+   "thumb": "img/g/sfw/tiru/ed3d8696f88d_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "b2fe1aaf3d46",
    "char": "sefi",
    "nsfw": false,
@@ -185,6 +198,19 @@
    "src": "img/g/sfw/sefi/b2fe1aaf3d46.webp",
    "thumb": "img/g/sfw/sefi/b2fe1aaf3d46_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "adbf2db44ffc",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜、こたつ。白いタートルネックのニットのリリアが、チェックのひざ掛けにくるまって甘栗の袋を開け、一粒ずつむいては口に",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/lilia/adbf2db44ffc.webp",
+   "thumb": "img/g/sfw/lilia/adbf2db44ffc_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
