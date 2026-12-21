@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,66 @@
   }
  },
  "counts": {
+  "sfw:tiru": 596,
   "sfw:sefi": 597,
   "sfw:lilia": 777,
-  "sfw:tiru": 592,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 967,
+ "held": 969,
  "items": [
+  {
+   "id": "ed8a6f297c98",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夜の部屋でエアホッケーのおもちゃの台を囲んで勝負。ティルナが思いきりはじいたパックが台から飛び出して宙に舞い、ティル",
+   "date": "2026-12-19",
+   "src": "img/g/sfw/tiru/ed8a6f297c98.webp",
+   "thumb": "img/g/sfw/tiru/ed8a6f297c98_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "d73091cc3e1b",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬晴れの昼の郊外のカート場。黒いレーシングスーツのティルナが小さなレーシングカートのハンドルを両手でぎゅっとにぎり、タイ",
+   "date": "2026-12-19",
+   "src": "img/g/sfw/tiru/d73091cc3e1b.webp",
+   "thumb": "img/g/sfw/tiru/d73091cc3e1b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b9689bfb1046",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼の町の体育館のバドミントンのコート。ティルナがネットの手前で思いきり跳び上がって、体を弓なりにそらし、ラケットを頭",
+   "date": "2026-12-19",
+   "src": "img/g/sfw/tiru/b9689bfb1046.webp",
+   "thumb": "img/g/sfw/tiru/b9689bfb1046_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a923fd8c4b20",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "年の暮れの昼の古い町並みの石畳の通り。赤い法被に白い股引のティルナが、赤い獅子舞の獅子頭を両手で頭の上にかかげて口をかち",
+   "date": "2026-12-19",
+   "src": "img/g/sfw/tiru/a923fd8c4b20.webp",
+   "thumb": "img/g/sfw/tiru/a923fd8c4b20_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "c7d1bf24cd56",
    "char": "sefi",
