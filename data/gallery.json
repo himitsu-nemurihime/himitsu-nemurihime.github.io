@@ -23,9 +23,9 @@
   }
  },
  "counts": {
-  "sfw:tiru": 596,
-  "sfw:sefi": 597,
-  "sfw:lilia": 777,
+  "sfw:tiru": 598,
+  "sfw:sefi": 598,
+  "sfw:lilia": 778,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -58,6 +58,19 @@
    "h": 1280
   },
   {
+   "id": "c80fa2aeac57",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の公園。木登りの癖が抜けないティルナが、葉の落ちた大きな木の枝にまたがって幹にしがみつき、下を見て降りられなくなっ",
+   "date": "2026-12-19",
+   "src": "img/g/sfw/tiru/c80fa2aeac57.webp",
+   "thumb": "img/g/sfw/tiru/c80fa2aeac57_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "b9689bfb1046",
    "char": "tiru",
    "nsfw": false,
@@ -81,6 +94,45 @@
    "src": "img/g/sfw/tiru/a923fd8c4b20.webp",
    "thumb": "img/g/sfw/tiru/a923fd8c4b20_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "730ff0ecb554",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の屋内のアーチェリー場。3人が横一列に並んで弓を引いていて、いちばん手前のティルナは、放った矢が的のいちばん外の輪",
+   "date": "2026-12-19",
+   "src": "img/g/sfw/tiru/730ff0ecb554.webp",
+   "thumb": "img/g/sfw/tiru/730ff0ecb554_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "5626fde3f1dc",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "日本人初飛行の日にちなんで、冬晴れの昼の丘の上の原っぱ。水玉のセーラーワンピースのセフィリアが、手づくりの紙飛行機を青空",
+   "date": "2026-12-19",
+   "src": "img/g/sfw/sefi/5626fde3f1dc.webp",
+   "thumb": "img/g/sfw/sefi/5626fde3f1dc_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "265bd0dd641f",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝、鍛冶屋の見習いの作業着のリリアが、真っ赤に焼けた鉄をかなづちで打ち、ぱっと散る火花の中で、表情を変えずに口もとだ",
+   "date": "2026-12-19",
+   "src": "img/g/sfw/lilia/265bd0dd641f.webp",
+   "thumb": "img/g/sfw/lilia/265bd0dd641f_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
