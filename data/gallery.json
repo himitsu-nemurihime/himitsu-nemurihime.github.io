@@ -24,8 +24,8 @@
  },
  "counts": {
   "sfw:tiru": 598,
-  "sfw:sefi": 598,
-  "sfw:lilia": 778,
+  "sfw:sefi": 599,
+  "sfw:lilia": 779,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -97,6 +97,19 @@
    "h": 1280
   },
   {
+   "id": "a0d443ab030e",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 ろうそくの礼拝堂でハープを奏でるセフィリ",
+   "date": "2026-12-19",
+   "src": "img/g/sfw/sefi/a0d443ab030e.webp",
+   "thumb": "img/g/sfw/sefi/a0d443ab030e_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "730ff0ecb554",
    "char": "tiru",
    "nsfw": false,
@@ -120,6 +133,19 @@
    "src": "img/g/sfw/sefi/5626fde3f1dc.webp",
    "thumb": "img/g/sfw/sefi/5626fde3f1dc_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "3322d373315c",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子を雪だるまにしたら、を作るプロン",
+   "date": "2026-12-19",
+   "src": "img/g/sfw/lilia/3322d373315c.webp",
+   "thumb": "img/g/sfw/lilia/3322d373315c_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
