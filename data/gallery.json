@@ -24,7 +24,7 @@
  },
  "counts": {
   "sfw:lilia": 804,
-  "sfw:tiru": 632,
+  "sfw:tiru": 631,
   "sfw:sefi": 619,
   "sfw:three": 12
  },
@@ -133,19 +133,6 @@
    "src": "img/g/sfw/lilia/4c70329ab858.webp",
    "thumb": "img/g/sfw/lilia/4c70329ab858_t.webp",
    "w": 1280,
-   "h": 1280
-  },
-  {
-   "id": "43081630ac43",
-   "char": "tiru",
-   "nsfw": false,
-   "r18": false,
-   "level": null,
-   "title": "寒天発祥の日にちなんで、冬の夜おそくのお屋敷の台所。こっそり起きてきたティルナが、開けた冷蔵庫の明かりの前で、みかんとぶ",
-   "date": "2026-12-27",
-   "src": "img/g/sfw/tiru/43081630ac43.webp",
-   "thumb": "img/g/sfw/tiru/43081630ac43_t.webp",
-   "w": 720,
    "h": 1280
   },
   {
