@@ -23,13 +23,13 @@
   }
  },
  "counts": {
-  "sfw:lilia": 823,
-  "sfw:tiru": 650,
-  "sfw:sefi": 641,
+  "sfw:lilia": 826,
+  "sfw:tiru": 655,
+  "sfw:sefi": 645,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 997,
+ "held": 998,
  "items": [
   {
    "id": "f2a9edb04fcd",
@@ -71,6 +71,32 @@
    "h": 1280
   },
   {
+   "id": "df325c583c88",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "仕事納めの夕方の古い図書室のカウンター。片付いた机の上で、リリアが砂時計をそっと返して、落ちる砂を静かに見守る。そばに古",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/lilia/df325c583c88.webp",
+   "thumb": "img/g/sfw/lilia/df325c583c88_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "cfacb5c35a9d",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬晴れの昼の深い渓谷をゆっくり走る、屋根のないトロッコ列車の木の座席。いちばん前のティルナが、トンネルをぬけたとたんに目",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/tiru/cfacb5c35a9d.webp",
+   "thumb": "img/g/sfw/tiru/cfacb5c35a9d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "cf4bd7136009",
    "char": "tiru",
    "nsfw": false,
@@ -97,6 +123,19 @@
    "h": 1280
   },
   {
+   "id": "bf051b5f30de",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "年の瀬のデパートの物産展。試食を回っているうちに、両手に爪楊枝が増えていく",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/lilia/bf051b5f30de.webp",
+   "thumb": "img/g/sfw/lilia/bf051b5f30de_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "bbfe96cb2f02",
    "char": "sefi",
    "nsfw": false,
@@ -107,6 +146,32 @@
    "src": "img/g/sfw/sefi/bbfe96cb2f02.webp",
    "thumb": "img/g/sfw/sefi/bbfe96cb2f02_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "af500f6ef727",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子が年越しの夜空に浮かぶドローンシ",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/lilia/af500f6ef727.webp",
+   "thumb": "img/g/sfw/lilia/af500f6ef727_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "ae90595cc0ba",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "舞踏会が終わった夜の舞踏室。空色のドレスのセフィリアが片手を胸にあて、月の光の中で少し首をかしげて、恋人にもう一曲をお願",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/sefi/ae90595cc0ba.webp",
+   "thumb": "img/g/sfw/sefi/ae90595cc0ba_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
@@ -132,6 +197,19 @@
    "date": "2026-12-28",
    "src": "img/g/sfw/tiru/9f4c2efdfc4e.webp",
    "thumb": "img/g/sfw/tiru/9f4c2efdfc4e_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "96b62c1b6848",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬晴れの昼の公園の噴水の前。ティルナが大きなヨーヨーを回して技を決め、拍手に「もう一回いくよー！」とウインク",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/tiru/96b62c1b6848.webp",
+   "thumb": "img/g/sfw/tiru/96b62c1b6848_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -279,6 +357,19 @@
    "h": 1280
   },
   {
+   "id": "5fa62e9b8d93",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の昼の植物園のガラスの温室。外は冬なのにあたたかい温室の中で、セフィリアが白い胡蝶蘭の鉢にそっと顔を近づけ、片手で髪を",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/sefi/5fa62e9b8d93.webp",
+   "thumb": "img/g/sfw/sefi/5fa62e9b8d93_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "5d04a167bad0",
    "char": "sefi",
    "nsfw": false,
@@ -318,6 +409,19 @@
    "h": 1280
   },
   {
+   "id": "497fa9e29a31",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼の科学館の実験ショー、白衣とゴーグルのティルナがフラスコを持ち上げたとたん、中からもこもこの泡があふれ出して、目を",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/tiru/497fa9e29a31.webp",
+   "thumb": "img/g/sfw/tiru/497fa9e29a31_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "471e360131f5",
    "char": "lilia",
    "nsfw": false,
@@ -327,6 +431,19 @@
    "date": "2026-12-28",
    "src": "img/g/sfw/lilia/471e360131f5.webp",
    "thumb": "img/g/sfw/lilia/471e360131f5_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "43081630ac43",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "寒天発祥の日にちなんで、冬の夜おそくのお屋敷の台所。こっそり起きてきたティルナが、開けた冷蔵庫の明かりの前で、みかんとぶ",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/tiru/43081630ac43.webp",
+   "thumb": "img/g/sfw/tiru/43081630ac43_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -394,6 +511,45 @@
    "thumb": "img/g/sfw/sefi/0b927d7618c9_t.webp",
    "w": 1280,
    "h": 720
+  },
+  {
+   "id": "0b2957417437",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "年の瀬の夜、光の並木道のデート。もこもこのマフラーのティルナが振り向いて、恋人に手袋の両手をひろげ、歯を見せて笑う。吐く",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/tiru/0b2957417437.webp",
+   "thumb": "img/g/sfw/tiru/0b2957417437_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "08b0bd3cc308",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "クリスマス前夜の準備にちなんで、冬の夜の暖炉の部屋。セフィリアが、リボンをかけた大きなプレゼントの箱を両腕でかかえて、ツ",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/sefi/08b0bd3cc308.webp",
+   "thumb": "img/g/sfw/sefi/08b0bd3cc308_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0847bb6ad0b9",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 温室で指のカメレオンとにらめっこして笑い",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/sefi/0847bb6ad0b9.webp",
+   "thumb": "img/g/sfw/sefi/0847bb6ad0b9_t.webp",
+   "w": 720,
+   "h": 1280
   },
   {
    "id": "00f313ad27ae",
