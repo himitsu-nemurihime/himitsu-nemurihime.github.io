@@ -23,13 +23,13 @@
   }
  },
  "counts": {
-  "sfw:sefi": 651,
-  "sfw:lilia": 833,
-  "sfw:tiru": 662,
+  "sfw:sefi": 653,
+  "sfw:tiru": 665,
+  "sfw:lilia": 841,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 998,
+ "held": 999,
  "items": [
   {
    "id": "fc419e20cb54",
@@ -41,6 +41,19 @@
    "date": "2026-12-29",
    "src": "img/g/sfw/sefi/fc419e20cb54.webp",
    "thumb": "img/g/sfw/sefi/fc419e20cb54_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "f5769f5326ec",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 雪の朝の朱い鳥居の道でふり返ってほほえむ",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/tiru/f5769f5326ec.webp",
+   "thumb": "img/g/sfw/tiru/f5769f5326ec_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -58,6 +71,19 @@
    "h": 1280
   },
   {
+   "id": "dfb5bf30f229",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "福の日の昼の古いお屋敷の門の前。青竹の門松に、セフィリアが赤い実の南天の小枝をそっと差し足して、松の緑と赤い実に目を細め",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/sefi/dfb5bf30f229.webp",
+   "thumb": "img/g/sfw/sefi/dfb5bf30f229_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "d5275aef26af",
    "char": "tiru",
    "nsfw": false,
@@ -68,6 +94,32 @@
    "src": "img/g/sfw/tiru/d5275aef26af.webp",
    "thumb": "img/g/sfw/tiru/d5275aef26af_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "cfb45af56b8b",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼の静かな美術館の彫刻の部屋。白い大理石の女神の像のとなりで、リリアが像とまったく同じように、片手を胸に当てて、もう",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/cfb45af56b8b.webp",
+   "thumb": "img/g/sfw/lilia/cfb45af56b8b_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "cbbf0edab3c5",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子がクロスステッチの刺しゅうになる",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/sefi/cbbf0edab3c5.webp",
+   "thumb": "img/g/sfw/sefi/cbbf0edab3c5_t.webp",
+   "w": 853,
    "h": 1280
   },
   {
@@ -84,6 +136,19 @@
    "h": 1280
   },
   {
+   "id": "bda52d7ee0d8",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の夜の観覧車の中。黒いコートのリリアが窓に指先をそえて夜の街を見るふりをしながら、横目で恋人を見て、ほおを赤くしてくち",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/bda52d7ee0d8.webp",
+   "thumb": "img/g/sfw/lilia/bda52d7ee0d8_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "b41fa10a764e",
    "char": "sefi",
    "nsfw": false,
@@ -94,6 +159,45 @@
    "src": "img/g/sfw/sefi/b41fa10a764e.webp",
    "thumb": "img/g/sfw/sefi/b41fa10a764e_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "b3e5626cb322",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "深夜のコンビニの店番。雑誌の棚を直しながら大きなあくびをする",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/b3e5626cb322.webp",
+   "thumb": "img/g/sfw/lilia/b3e5626cb322_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "abae2c74ca6d",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬晴れの昼の大きな客船の甲板。床に描かれた細長いコートで、ティルナが長い棒で円盤をすべらせたあと前のめりになって行方を見",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/abae2c74ca6d.webp",
+   "thumb": "img/g/sfw/lilia/abae2c74ca6d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "a66b3098b977",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の夜のランプの明かりの前。リリアが古い革表紙の本を一冊胸に抱いて、小首をかしげてこちらを見る",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/a66b3098b977.webp",
+   "thumb": "img/g/sfw/lilia/a66b3098b977_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
@@ -162,6 +266,19 @@
    "h": 1280
   },
   {
+   "id": "6c23e1b2737a",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "昼の動物園の砂の丘の広場。飼育の手伝いの休けいで横向きに寝そべったリリアの腰の上に、ミーアキャットが一匹すっくと立って、",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/6c23e1b2737a.webp",
+   "thumb": "img/g/sfw/lilia/6c23e1b2737a_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
    "id": "5f6cf90b84cd",
    "char": "tiru",
    "nsfw": false,
@@ -175,6 +292,32 @@
    "h": 1280
   },
   {
+   "id": "3a3df6c16483",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の昼の大きな屋内の温水プール。紺と白の競泳水着のリリアが飛び込み台で腕を伸ばして準備運動をし、片目をつむる",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/3a3df6c16483.webp",
+   "thumb": "img/g/sfw/lilia/3a3df6c16483_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "2ea8bd607f3b",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "年末の夜、灯りのともる部屋。もこもこの黄色いニットのティルナが、仕事納めから帰ってきた恋人を、両手のハートと満面の笑みで",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/tiru/2ea8bd607f3b.webp",
+   "thumb": "img/g/sfw/tiru/2ea8bd607f3b_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "0aa317d34a3c",
    "char": "sefi",
    "nsfw": false,
@@ -184,6 +327,32 @@
    "date": "2026-12-29",
    "src": "img/g/sfw/sefi/0aa317d34a3c.webp",
    "thumb": "img/g/sfw/sefi/0aa317d34a3c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "02610ce10204",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の朝、郵便配達の制服のティルナが、両腕いっぱいに小包をかかえて走ってきて、止まりきれずに目をまるくしたまま「とまれなー",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/tiru/02610ce10204.webp",
+   "thumb": "img/g/sfw/tiru/02610ce10204_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "010d3f23d691",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "古い映画館の赤い客席。3人で一つの大きなポップコーンを分け合い、スクリーンの光に照らされてそろって笑う",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/010d3f23d691.webp",
+   "thumb": "img/g/sfw/lilia/010d3f23d691_t.webp",
    "w": 720,
    "h": 1280
   },
