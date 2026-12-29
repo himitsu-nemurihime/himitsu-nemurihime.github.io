@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,170 @@
   }
  },
  "counts": {
-  "sfw:lilia": 826,
-  "sfw:tiru": 655,
-  "sfw:sefi": 645,
+  "sfw:sefi": 651,
+  "sfw:lilia": 833,
+  "sfw:tiru": 662,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
  "held": 998,
  "items": [
+  {
+   "id": "fc419e20cb54",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#さいそく 2",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/sefi/fc419e20cb54.webp",
+   "thumb": "img/g/sfw/sefi/fc419e20cb54_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "e63b34dc36fb",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#冬のあったかグルメ",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/e63b34dc36fb.webp",
+   "thumb": "img/g/sfw/lilia/e63b34dc36fb_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "d5275aef26af",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#さいそく 3",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/tiru/d5275aef26af.webp",
+   "thumb": "img/g/sfw/tiru/d5275aef26af_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "cb39eaf12e03",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#冬のあったかグルメ 3",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/tiru/cb39eaf12e03.webp",
+   "thumb": "img/g/sfw/tiru/cb39eaf12e03_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "b41fa10a764e",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 1,
+   "title": "#巫女さん 2",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/sefi/b41fa10a764e.webp",
+   "thumb": "img/g/sfw/sefi/b41fa10a764e_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "9d634f9e5e8b",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 1,
+   "title": "#巫女さん 3",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/tiru/9d634f9e5e8b.webp",
+   "thumb": "img/g/sfw/tiru/9d634f9e5e8b_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "92d8ab43a111",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 1,
+   "title": "#巫女さん",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/92d8ab43a111.webp",
+   "thumb": "img/g/sfw/lilia/92d8ab43a111_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "8788a2ff403f",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#さいそく",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/8788a2ff403f.webp",
+   "thumb": "img/g/sfw/lilia/8788a2ff403f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "7441c6fd53c9",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#巫女さん 2",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/sefi/7441c6fd53c9.webp",
+   "thumb": "img/g/sfw/sefi/7441c6fd53c9_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "705b485e614d",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#巫女さん",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/lilia/705b485e614d.webp",
+   "thumb": "img/g/sfw/lilia/705b485e614d_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "5f6cf90b84cd",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#巫女さん 3",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/tiru/5f6cf90b84cd.webp",
+   "thumb": "img/g/sfw/tiru/5f6cf90b84cd_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0aa317d34a3c",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#冬のあったかグルメ 2",
+   "date": "2026-12-29",
+   "src": "img/g/sfw/sefi/0aa317d34a3c.webp",
+   "thumb": "img/g/sfw/sefi/0aa317d34a3c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
   {
    "id": "f2a9edb04fcd",
    "char": "lilia",
@@ -81,6 +237,19 @@
    "src": "img/g/sfw/lilia/df325c583c88.webp",
    "thumb": "img/g/sfw/lilia/df325c583c88_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "de58a3d2f566",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "暖炉のある談話室の編み物。セフィリアの毛糸が椅子の脚に絡まって困り顔になり、リリアがしゃがんで笑いながら毛糸をほどいてあ",
+   "date": "2026-12-28",
+   "src": "img/g/sfw/lilia/de58a3d2f566.webp",
+   "thumb": "img/g/sfw/lilia/de58a3d2f566_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
@@ -630,6 +799,32 @@
    "h": 1280
   },
   {
+   "id": "db1a9ea8b09f",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ふるさとの風景 3",
+   "date": "2026-12-27",
+   "src": "img/g/sfw/tiru/db1a9ea8b09f.webp",
+   "thumb": "img/g/sfw/tiru/db1a9ea8b09f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "d6c54387fb7a",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#AIゆく年くる年 2",
+   "date": "2026-12-27",
+   "src": "img/g/sfw/sefi/d6c54387fb7a.webp",
+   "thumb": "img/g/sfw/sefi/d6c54387fb7a_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "d6301f4dba5f",
    "char": "sefi",
    "nsfw": false,
@@ -734,6 +929,19 @@
    "h": 1280
   },
   {
+   "id": "b629d3ece0fe",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#AIゆく年くる年",
+   "date": "2026-12-27",
+   "src": "img/g/sfw/lilia/b629d3ece0fe.webp",
+   "thumb": "img/g/sfw/lilia/b629d3ece0fe_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "a6cd561bd3a7",
    "char": "lilia",
    "nsfw": false,
@@ -795,6 +1003,19 @@
    "date": "2026-12-27",
    "src": "img/g/sfw/lilia/967574bcd639.webp",
    "thumb": "img/g/sfw/lilia/967574bcd639_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "935ca75e89f8",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#AIゆく年くる年 3",
+   "date": "2026-12-27",
+   "src": "img/g/sfw/tiru/935ca75e89f8.webp",
+   "thumb": "img/g/sfw/tiru/935ca75e89f8_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -991,6 +1212,19 @@
    "src": "img/g/sfw/lilia/3dae3f2a64a2.webp",
    "thumb": "img/g/sfw/lilia/3dae3f2a64a2_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "3d3b2e17757b",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "#ふるさとの風景",
+   "date": "2026-12-27",
+   "src": "img/g/sfw/lilia/3d3b2e17757b.webp",
+   "thumb": "img/g/sfw/lilia/3d3b2e17757b_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
@@ -1653,6 +1887,32 @@
    "date": "2026-12-22",
    "src": "img/g/sfw/tiru/9031f7502886.webp",
    "thumb": "img/g/sfw/tiru/9031f7502886_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "53eecc8568bb",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 1,
+   "title": "#魔法 2",
+   "date": "2026-12-22",
+   "src": "img/g/sfw/sefi/53eecc8568bb.webp",
+   "thumb": "img/g/sfw/sefi/53eecc8568bb_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "531d8a67bcc5",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 1,
+   "title": "#魔法 3",
+   "date": "2026-12-22",
+   "src": "img/g/sfw/tiru/531d8a67bcc5.webp",
+   "thumb": "img/g/sfw/tiru/531d8a67bcc5_t.webp",
    "w": 720,
    "h": 1280
   },
