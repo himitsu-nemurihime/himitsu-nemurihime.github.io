@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "chars": {
   "lilia": {
    "name": "リリア・ノワール",
@@ -23,14 +23,144 @@
   }
  },
  "counts": {
-  "sfw:sefi": 653,
-  "sfw:tiru": 665,
-  "sfw:lilia": 841,
+  "sfw:tiru": 674,
+  "sfw:lilia": 846,
+  "sfw:sefi": 659,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 999,
+ "held": 1000,
  "items": [
+  {
+   "id": "bb2b8afc5ce3",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の朝のお屋敷の庭先で、三人が餅つきをしている。ティルナは大きな杵を両手で振り上げ、セフィリアは臼の横で手を水にぬらして",
+   "date": "2026-12-30",
+   "src": "img/g/sfw/tiru/bb2b8afc5ce3.webp",
+   "thumb": "img/g/sfw/tiru/bb2b8afc5ce3_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "873421e6d6d6",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の午後のお屋敷の裏庭の、れんがの長い炉。太い木の棒に生地をかけては焼いて、何重にもなったバームクーヘンを三人で作ってい",
+   "date": "2026-12-30",
+   "src": "img/g/sfw/tiru/873421e6d6d6.webp",
+   "thumb": "img/g/sfw/tiru/873421e6d6d6_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "6893e3e59cac",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子のだるまと並ぶお正月の1枚を作る",
+   "date": "2026-12-30",
+   "src": "img/g/sfw/tiru/6893e3e59cac.webp",
+   "thumb": "img/g/sfw/tiru/6893e3e59cac_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "5773219f0a79",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "年越しの支度の夜のお屋敷の和室。お正月に着る黄色い着物をひと足先に着てみたティルナが、花柄の長い袖を大きく広げて片足でく",
+   "date": "2026-12-30",
+   "src": "img/g/sfw/tiru/5773219f0a79.webp",
+   "thumb": "img/g/sfw/tiru/5773219f0a79_t.webp",
+   "w": 876,
+   "h": 1280
+  },
+  {
+   "id": "4d68ad301591",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "雪のふる年の瀬の帰り道の夜。恋人に借りた大きな紺色の上着を着たティルナが、そろえた両手を口もとにあてて、ほっぺを赤くして",
+   "date": "2026-12-30",
+   "src": "img/g/sfw/tiru/4d68ad301591.webp",
+   "thumb": "img/g/sfw/tiru/4d68ad301591_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "434515f00e9c",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 花を閉じこめた氷を朝日に透かすリリア",
+   "date": "2026-12-30",
+   "src": "img/g/sfw/lilia/434515f00e9c.webp",
+   "thumb": "img/g/sfw/lilia/434515f00e9c_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "3a329fdfab59",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "年の瀬の夜会をふたりで抜け出した月夜。肩の出た黒いドレスに赤いショールをかけたリリアが、くちびるの前に人さし指をたてて、",
+   "date": "2026-12-30",
+   "src": "img/g/sfw/lilia/3a329fdfab59.webp",
+   "thumb": "img/g/sfw/lilia/3a329fdfab59_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "32f409f91dd0",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "夜のろうそくの明かりの前。ゴスロリのリリアが、赤い封蝋を押した封筒を両手で胸の前に持ち、首をかしげて、赤と黒のどちらがよ",
+   "date": "2026-12-30",
+   "src": "img/g/sfw/lilia/32f409f91dd0.webp",
+   "thumb": "img/g/sfw/lilia/32f409f91dd0_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "256007ae1d8f",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "夜の動物園の水中トンネルの、大きな丸いガラス窓の前。ティルナが毛布の上に仰向けに寝ころび、ガラスの向こうの水の底に立つ白",
+   "date": "2026-12-30",
+   "src": "img/g/sfw/tiru/256007ae1d8f.webp",
+   "thumb": "img/g/sfw/tiru/256007ae1d8f_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "0d4880efe184",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "昼の光のさすお城の居間の、ピンクのソファ。横向きに寝そべったセフィリアの手の甲に、すずめがちょこんととまり、セフィリアは",
+   "date": "2026-12-30",
+   "src": "img/g/sfw/sefi/0d4880efe184.webp",
+   "thumb": "img/g/sfw/sefi/0d4880efe184_t.webp",
+   "w": 1280,
+   "h": 720
+  },
   {
    "id": "fc419e20cb54",
    "char": "sefi",
@@ -2034,6 +2164,19 @@
    "h": 1280
   },
   {
+   "id": "bd7035af2f6f",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子の折り紙（折り方の図と、折り上が",
+   "date": "2026-12-22",
+   "src": "img/g/sfw/lilia/bd7035af2f6f.webp",
+   "thumb": "img/g/sfw/lilia/bd7035af2f6f_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
    "id": "a43db18694d8",
    "char": "sefi",
    "nsfw": false,
@@ -2086,6 +2229,19 @@
    "h": 1280
   },
   {
+   "id": "5027e6d31bd1",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 朝市で大きなカニを持ち上げて目をまるくす",
+   "date": "2026-12-22",
+   "src": "img/g/sfw/sefi/5027e6d31bd1.webp",
+   "thumb": "img/g/sfw/sefi/5027e6d31bd1_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "4b5bb53d6268",
    "char": "lilia",
    "nsfw": false,
@@ -2109,6 +2265,19 @@
    "src": "img/g/sfw/lilia/41ab14afe011.webp",
    "thumb": "img/g/sfw/lilia/41ab14afe011_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "40c3d7688ee9",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "定時 漫画動画 セフィリア様は回るお寿司が取れない",
+   "date": "2026-12-22",
+   "src": "img/g/sfw/sefi/40c3d7688ee9.webp",
+   "thumb": "img/g/sfw/sefi/40c3d7688ee9_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
@@ -2918,6 +3087,19 @@
    "h": 1280
   },
   {
+   "id": "06031a593147",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "定時 漫画動画 セフィリア様は羊飼いになりたい",
+   "date": "2026-12-16",
+   "src": "img/g/sfw/sefi/06031a593147.webp",
+   "thumb": "img/g/sfw/sefi/06031a593147_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "f6234ac839b9",
    "char": "sefi",
    "nsfw": false,
@@ -3005,6 +3187,19 @@
    "date": "2026-12-15",
    "src": "img/g/sfw/lilia/71f5636c1077.webp",
    "thumb": "img/g/sfw/lilia/71f5636c1077_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "6a05b75e86b2",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "定時 漫画動画 城壁のつららでつくる冬だけの木琴",
+   "date": "2026-12-15",
+   "src": "img/g/sfw/tiru/6a05b75e86b2.webp",
+   "thumb": "img/g/sfw/tiru/6a05b75e86b2_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -3369,6 +3564,19 @@
    "date": "2026-12-14",
    "src": "img/g/sfw/lilia/17e392d815e2.webp",
    "thumb": "img/g/sfw/lilia/17e392d815e2_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0d5133d830c0",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "定時 漫画動画 眠れない夜に子守唄を歌ってあげたら",
+   "date": "2026-12-14",
+   "src": "img/g/sfw/lilia/0d5133d830c0.webp",
+   "thumb": "img/g/sfw/lilia/0d5133d830c0_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -6844,6 +7052,19 @@
    "h": 1280
   },
   {
+   "id": "fed124510618",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#セフィリア 2",
+   "date": "2026-11-29",
+   "src": "img/g/sfw/sefi/fed124510618.webp",
+   "thumb": "img/g/sfw/sefi/fed124510618_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "fcc848cd0043",
    "char": "tiru",
    "nsfw": false,
@@ -7052,6 +7273,19 @@
    "h": 1280
   },
   {
+   "id": "b809dc06a34f",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#セフィリア",
+   "date": "2026-11-28",
+   "src": "img/g/sfw/sefi/b809dc06a34f.webp",
+   "thumb": "img/g/sfw/sefi/b809dc06a34f_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "afc13071ae09",
    "char": "tiru",
    "nsfw": false,
@@ -7100,6 +7334,19 @@
    "date": "2026-11-28",
    "src": "img/g/sfw/lilia/623f398a7672.webp",
    "thumb": "img/g/sfw/lilia/623f398a7672_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "598ba22d0e61",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ティルナ",
+   "date": "2026-11-28",
+   "src": "img/g/sfw/tiru/598ba22d0e61.webp",
+   "thumb": "img/g/sfw/tiru/598ba22d0e61_t.webp",
    "w": 720,
    "h": 1280
   },
@@ -7321,6 +7568,19 @@
    "date": "2026-11-27",
    "src": "img/g/sfw/sefi/71fa08635ac7.webp",
    "thumb": "img/g/sfw/sefi/71fa08635ac7_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "6be86ba51040",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": 0,
+   "title": "#ティルナ",
+   "date": "2026-11-27",
+   "src": "img/g/sfw/tiru/6be86ba51040.webp",
+   "thumb": "img/g/sfw/tiru/6be86ba51040_t.webp",
    "w": 720,
    "h": 1280
   },
