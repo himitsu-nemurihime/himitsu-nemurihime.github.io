@@ -23,13 +23,13 @@
   }
  },
  "counts": {
-  "sfw:tiru": 688,
-  "sfw:lilia": 860,
-  "sfw:sefi": 673,
+  "sfw:tiru": 693,
+  "sfw:lilia": 863,
+  "sfw:sefi": 677,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
- "held": 1000,
+ "held": 1001,
  "items": [
   {
    "id": "c2619cee1741",
@@ -84,6 +84,58 @@
    "h": 1280
   },
   {
+   "id": "fcc505ade7a4",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "大晦日の夕暮れの水の都。金色のランタンがいくつも水に浮かぶ水路を、ゴンドラがゆっくりすすむ。セフィリアが赤と白のクッショ",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/sefi/fcc505ade7a4.webp",
+   "thumb": "img/g/sfw/sefi/fcc505ade7a4_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
+   "id": "ea3e43a0f4c8",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 うちの子と年越しの言葉のバルーンの1枚を",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/lilia/ea3e43a0f4c8.webp",
+   "thumb": "img/g/sfw/lilia/ea3e43a0f4c8_t.webp",
+   "w": 853,
+   "h": 1280
+  },
+  {
+   "id": "df9c8b498dcd",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "大晦日の夜のクラシックホテルのフロント。制服のリリアが、カウンターの呼び鈴をちんと鳴らされた瞬間、すっと背すじをのばし、",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/lilia/df9c8b498dcd.webp",
+   "thumb": "img/g/sfw/lilia/df9c8b498dcd_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "bb425c9ac280",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "大晦日の夜ふけ、ろうそくの灯る部屋。白いレースの寝間着に青いショールのセフィリアが、ココアのマグカップを両手で持って、首",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/sefi/bb425c9ac280.webp",
+   "thumb": "img/g/sfw/sefi/bb425c9ac280_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "b61a87c1ae5f",
    "char": "tiru",
    "nsfw": false,
@@ -94,6 +146,19 @@
    "src": "img/g/sfw/tiru/b61a87c1ae5f.webp",
    "thumb": "img/g/sfw/tiru/b61a87c1ae5f_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "b10780b65417",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の午後の科学館で、三人が静電気の実験をしている。ティルナは銀色の丸い球に両手をのせて髪がふわっと四方に広がって大喜びし",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/tiru/b10780b65417.webp",
+   "thumb": "img/g/sfw/tiru/b10780b65417_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
@@ -110,6 +175,32 @@
    "h": 1280
   },
   {
+   "id": "a49944a0c210",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "大晦日の夜のお屋敷の庭。恋人とふたりで年が明けるのを待ちながら、ティルナが夏に残した手持ち花火に火をつけて、ぱちぱちはじ",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/tiru/a49944a0c210.webp",
+   "thumb": "img/g/sfw/tiru/a49944a0c210_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "9d49ec8f8176",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "冬の午後の陽だまり。セフィリアが金色のはちみつのびんを両手でつつんで、目をふせてのぞきこんでいる。びんのふちとはちみつが",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/sefi/9d49ec8f8176.webp",
+   "thumb": "img/g/sfw/sefi/9d49ec8f8176_t.webp",
+   "w": 1280,
+   "h": 1280
+  },
+  {
    "id": "9aaf6785eba9",
    "char": "tiru",
    "nsfw": false,
@@ -120,6 +211,19 @@
    "src": "img/g/sfw/tiru/9aaf6785eba9.webp",
    "thumb": "img/g/sfw/tiru/9aaf6785eba9_t.webp",
    "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "6e22671c2d57",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬晴れの昼のダチョウの牧場。ティルナが顔より大きなダチョウの卵を胸にかかえて、中から聞こえた音に、口をあけて目をまんまる",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/tiru/6e22671c2d57.webp",
+   "thumb": "img/g/sfw/tiru/6e22671c2d57_t.webp",
+   "w": 1280,
    "h": 1280
   },
   {
@@ -175,6 +279,19 @@
    "h": 1280
   },
   {
+   "id": "45c341800201",
+   "char": "sefi",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "プロンプト配布 大みそかの夜の参道でりんご飴の最初のひと",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/sefi/45c341800201.webp",
+   "thumb": "img/g/sfw/sefi/45c341800201_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
    "id": "4148217222bd",
    "char": "sefi",
    "nsfw": false,
@@ -201,6 +318,19 @@
    "h": 720
   },
   {
+   "id": "1eddaa79c96a",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": true,
+   "level": 0,
+   "title": "冬の朝、開館前の自然史の博物館の大広間。リリアが床にうつぶせに寝そべって、スケッチブックに恐竜の骨をかいている。うしろの",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/lilia/1eddaa79c96a.webp",
+   "thumb": "img/g/sfw/lilia/1eddaa79c96a_t.webp",
+   "w": 1280,
+   "h": 720
+  },
+  {
    "id": "19466f58ad0c",
    "char": "sefi",
    "nsfw": false,
@@ -214,6 +344,19 @@
    "h": 1280
   },
   {
+   "id": "16d1f29c31f1",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "大晦日の夜ふけの寝室。新年になる瞬間まで起きていると言いはるティルナが、ベッドのふちにすわって、黒い目ざまし時計を両腕で",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/tiru/16d1f29c31f1.webp",
+   "thumb": "img/g/sfw/tiru/16d1f29c31f1_t.webp",
+   "w": 876,
+   "h": 1280
+  },
+  {
    "id": "0b8c76857313",
    "char": "lilia",
    "nsfw": false,
@@ -223,6 +366,19 @@
    "date": "2026-12-31",
    "src": "img/g/sfw/lilia/0b8c76857313.webp",
    "thumb": "img/g/sfw/lilia/0b8c76857313_t.webp",
+   "w": 720,
+   "h": 1280
+  },
+  {
+   "id": "0aeb92a18ab0",
+   "char": "tiru",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "大晦日の夕方のお屋敷の、暖炉の火がゆれる広間。今年さいごの三人の小さな音楽隊で、ティルナは、右手のタンバリンを頭の横で鳴",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/tiru/0aeb92a18ab0.webp",
+   "thumb": "img/g/sfw/tiru/0aeb92a18ab0_t.webp",
    "w": 720,
    "h": 1280
   },
