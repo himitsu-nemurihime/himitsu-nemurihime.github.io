@@ -25,7 +25,7 @@
  "counts": {
   "sfw:tiru": 698,
   "sfw:sefi": 685,
-  "sfw:lilia": 871,
+  "sfw:lilia": 872,
   "sfw:three": 12
  },
  "max_nsfw_level": 1,
@@ -263,6 +263,19 @@
    "src": "img/g/sfw/lilia/df9c8b498dcd.webp",
    "thumb": "img/g/sfw/lilia/df9c8b498dcd_t.webp",
    "w": 1280,
+   "h": 1280
+  },
+  {
+   "id": "c025d02a647e",
+   "char": "lilia",
+   "nsfw": false,
+   "r18": false,
+   "level": null,
+   "title": "定時 漫画動画 リリアは大掃除で何も捨てられない",
+   "date": "2026-12-31",
+   "src": "img/g/sfw/lilia/c025d02a647e.webp",
+   "thumb": "img/g/sfw/lilia/c025d02a647e_t.webp",
+   "w": 720,
    "h": 1280
   },
   {
